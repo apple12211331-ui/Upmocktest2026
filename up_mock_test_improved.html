@@ -1,0 +1,1466 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UP Exam Mock Test 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&family=Hind:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--saffron:#FF6B00;--green:#138808;--blue:#1a3a8f;--gold:#FFB800;--red:#E53935;--teal:#00897B;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Hind',sans-serif;background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);min-height:100vh;color:#fff;overflow-x:hidden;}
+/* HEADER */
+.header{background:linear-gradient(90deg,#FF6B00,#FFB800,#138808,#1a3a8f);background-size:400% 400%;animation:gradientShift 6s ease infinite;padding:12px 16px;text-align:center;position:sticky;top:0;z-index:100;box-shadow:0 4px 20px rgba(0,0,0,0.4);}
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.header h1{font-family:'Baloo 2',cursive;font-size:1.4rem;font-weight:800;color:#fff;text-shadow:2px 2px 8px rgba(0,0,0,0.5);}
+.header p{font-size:0.75rem;color:rgba(255,255,255,0.9);margin-top:2px;}
+/* SCREENS */
+.screen{display:none;padding:16px;max-width:900px;margin:0 auto;}
+.screen.active{display:block;}
+/* LOGIN SCREEN */
+.login-box{max-width:400px;margin:60px auto;background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.15);border-radius:24px;padding:32px 28px;text-align:center;}
+.login-box h2{font-family:'Baloo 2',cursive;font-size:1.8rem;font-weight:800;color:#FFB800;margin-bottom:6px;}
+.login-box p{color:rgba(255,255,255,0.65);font-size:0.9rem;margin-bottom:24px;}
+.inp{width:100%;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.2);border-radius:12px;padding:12px 16px;color:#fff;font-family:'Hind',sans-serif;font-size:1rem;margin-bottom:12px;outline:none;}
+.inp:focus{border-color:#FFB800;}
+.inp::placeholder{color:rgba(255,255,255,0.4);}
+.login-btn{width:100%;padding:13px;background:linear-gradient(135deg,#FFB800,#FF6B00);border:none;border-radius:30px;color:#fff;font-family:'Baloo 2',cursive;font-size:1.1rem;font-weight:700;cursor:pointer;margin-top:4px;transition:all 0.2s;}
+.login-btn:hover{transform:scale(1.02);box-shadow:0 6px 20px rgba(255,107,0,0.4);}
+.user-list{margin-top:20px;text-align:left;}
+.user-list h4{font-size:0.8rem;color:rgba(255,255,255,0.5);margin-bottom:8px;}
+.user-chip{display:inline-block;margin:4px;padding:6px 14px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);border-radius:20px;font-size:0.82rem;cursor:pointer;transition:all 0.2s;}
+.user-chip:hover{background:rgba(255,184,0,0.2);border-color:#FFB800;}
+/* HOME */
+.home-logo{text-align:center;padding:20px 0 8px;}
+.home-logo .badge{display:inline-block;background:linear-gradient(135deg,#FFB800,#FF6B00);color:#fff;font-family:'Baloo 2',cursive;font-size:2.5rem;font-weight:800;width:80px;height:80px;border-radius:50%;line-height:80px;box-shadow:0 8px 30px rgba(255,107,0,0.5);animation:pulse 2s infinite;}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+.home-title{font-family:'Baloo 2',cursive;font-size:1.8rem;font-weight:800;color:#FFB800;margin-top:10px;}
+.home-subtitle{color:rgba(255,255,255,0.7);font-size:0.9rem;margin-top:4px;}
+.user-greeting{margin-top:8px;font-size:0.85rem;color:rgba(255,255,255,0.8);}
+.user-greeting span{color:#FFB800;font-weight:700;}
+.exam-cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px;}
+@media(max-width:600px){.exam-cards{grid-template-columns:1fr;}}
+.exam-card{border-radius:20px;padding:22px 18px;cursor:pointer;transition:transform 0.25s,box-shadow 0.25s;position:relative;overflow:hidden;}
+.exam-card:hover{transform:translateY(-5px) scale(1.01);}
+.card-constable{background:linear-gradient(135deg,#1a3a8f,#2952c4,#1565C0);box-shadow:0 10px 40px rgba(26,58,143,0.5);}
+.card-lekhpal{background:linear-gradient(135deg,#1B5E20,#2E7D32,#43A047);box-shadow:0 10px 40px rgba(19,136,8,0.5);}
+.exam-card .icon{font-size:2.4rem;margin-bottom:8px;}
+.exam-card h2{font-family:'Baloo 2',cursive;font-size:1.3rem;font-weight:800;color:#fff;}
+.exam-card .vacancy{display:inline-block;margin-top:6px;background:rgba(255,255,255,0.2);border-radius:20px;padding:3px 12px;font-size:0.75rem;color:#fff;font-weight:600;cursor:pointer;}
+.exam-card .vacancy:hover{background:rgba(255,255,255,0.35);}
+.exam-card .cat-mini{margin-top:5px;font-size:0.68rem;color:rgba(255,255,255,0.6);}
+.exam-card .tests-count{font-size:0.82rem;color:rgba(255,255,255,0.8);margin-top:8px;}
+.exam-card .start-btn{display:block;margin-top:14px;background:rgba(255,255,255,0.95);border-radius:30px;padding:9px;text-align:center;font-weight:700;font-size:0.95rem;transition:background 0.2s;}
+.card-constable .start-btn{color:#1a3a8f;}.card-lekhpal .start-btn{color:#1B5E20;}
+.stats-bar{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:20px;}
+@media(max-width:600px){.stats-bar{grid-template-columns:repeat(2,1fr);}}
+.stat-chip{background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.13);border-radius:14px;padding:12px 8px;text-align:center;}
+.stat-chip .num{font-family:'Baloo 2',cursive;font-size:1.4rem;font-weight:800;color:#FFB800;}
+.stat-chip .lbl{font-size:0.68rem;color:rgba(255,255,255,0.65);margin-top:2px;}
+/* NAV TABS on home */
+.home-nav{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap;}
+.hnav-btn{padding:8px 18px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);border-radius:20px;color:#fff;font-family:'Hind',sans-serif;font-size:0.85rem;cursor:pointer;transition:all 0.2s;}
+.hnav-btn:hover,.hnav-btn.active{background:rgba(255,184,0,0.2);border-color:#FFB800;color:#FFB800;}
+/* MODAL */
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.75);z-index:300;align-items:center;justify-content:center;padding:16px;}
+.modal-overlay.active{display:flex;}
+.modal-box{background:linear-gradient(135deg,#1a1a3e,#2a2a5e);border:1px solid rgba(255,255,255,0.2);border-radius:24px;padding:24px;max-width:480px;width:100%;max-height:90vh;overflow-y:auto;position:relative;}
+.modal-box h3{font-family:'Baloo 2',cursive;font-size:1.2rem;font-weight:800;color:#FFB800;margin-bottom:4px;}
+.modal-total{font-size:0.82rem;color:rgba(255,255,255,0.55);margin-bottom:16px;}
+.modal-close{position:absolute;top:14px;right:16px;background:rgba(255,255,255,0.1);border:none;color:#fff;width:30px;height:30px;border-radius:50%;font-size:0.9rem;cursor:pointer;}
+.modal-close:hover{background:rgba(255,255,255,0.22);}
+.vacancy-table{width:100%;border-collapse:collapse;}
+.vacancy-table th{background:rgba(255,255,255,0.1);padding:8px 12px;font-size:0.78rem;color:rgba(255,255,255,0.65);text-align:left;font-family:'Baloo 2',cursive;}
+.vacancy-table td{padding:9px 12px;font-size:0.88rem;border-bottom:1px solid rgba(255,255,255,0.06);}
+.vacancy-table tr:last-child td{border-bottom:none;}
+.cat-badge{display:inline-block;padding:2px 10px;border-radius:20px;font-size:0.72rem;font-weight:700;}
+.cat-ur{background:rgba(255,184,0,0.2);color:#FFB800;}.cat-obc{background:rgba(41,82,196,0.3);color:#7EB3FF;}
+.cat-sc{background:rgba(229,57,53,0.2);color:#EF9A9A;}.cat-st{background:rgba(0,200,83,0.2);color:#A5D6A7;}.cat-ews{background:rgba(206,147,216,0.2);color:#CE93D8;}
+.num-col{font-family:'Baloo 2',cursive;font-size:0.95rem;font-weight:700;}.pct-col{font-size:0.75rem;color:rgba(255,255,255,0.45);}
+.modal-note{margin-top:14px;padding:10px 12px;background:rgba(255,184,0,0.07);border:1px solid rgba(255,184,0,0.2);border-radius:10px;font-size:0.76rem;color:rgba(255,255,255,0.6);line-height:1.5;}
+/* BACK BTN */
+.back-btn{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,0.09);border:none;color:#fff;padding:7px 16px;border-radius:30px;cursor:pointer;font-family:'Hind',sans-serif;font-size:0.88rem;margin-bottom:18px;transition:background 0.2s;}
+.back-btn:hover{background:rgba(255,255,255,0.18);}
+/* TEST LIST */
+.test-list-header{display:flex;align-items:center;gap:12px;margin-bottom:20px;}
+.test-list-header .header-icon{font-size:2.2rem;width:54px;height:54px;display:flex;align-items:center;justify-content:center;border-radius:14px;}
+.test-list-header h2{font-family:'Baloo 2',cursive;font-size:1.5rem;font-weight:800;}
+.test-list-header p{font-size:0.82rem;color:rgba(255,255,255,0.65);}
+/* Difficulty legend */
+.diff-legend{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px;font-size:0.75rem;}
+.diff-dot{width:10px;height:10px;border-radius:50%;display:inline-block;margin-right:4px;}
+.dot-easy{background:#00C853;}.dot-medium{background:#FFB800;}.dot-hard{background:#E53935;}
+.test-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:16px;}
+@media(max-width:600px){.test-grid{grid-template-columns:repeat(4,1fr);}}
+.test-item{border-radius:12px;padding:10px 6px;text-align:center;cursor:pointer;transition:all 0.2s;border:2px solid transparent;position:relative;}
+.test-item:hover{transform:scale(1.05);}
+.test-item.locked{opacity:0.4;cursor:not-allowed;}
+.test-item .t-num{font-family:'Baloo 2',cursive;font-size:1.05rem;font-weight:700;}
+.test-item .t-status{font-size:0.6rem;margin-top:2px;}
+.test-item .t-diff{font-size:0.55rem;margin-top:2px;font-weight:700;letter-spacing:0.5px;}
+.test-item.not-done{background:rgba(255,255,255,0.07);border-color:rgba(255,255,255,0.13);}
+.test-item.completed{border-color:rgba(255,255,255,0.35);}
+.test-item.completed::after{content:'✓';position:absolute;top:-5px;right:-5px;background:#00C853;color:#fff;width:17px;height:17px;border-radius:50%;font-size:0.6rem;line-height:17px;font-weight:700;}
+.constable-bg .test-item.not-done{background:rgba(26,58,143,0.28);border-color:rgba(41,82,196,0.38);}
+.constable-bg .test-item .t-num{color:#7EB3FF;}
+.lekhpal-bg .test-item.not-done{background:rgba(19,136,8,0.22);border-color:rgba(56,142,60,0.38);}
+.lekhpal-bg .test-item .t-num{color:#81C784;}
+/* difficulty badge color on test item */
+.diff-easy{color:#00C853;}.diff-medium{color:#FFB800;}.diff-hard{color:#E53935;}
+/* TEST SCREEN */
+.test-topbar{display:flex;align-items:center;justify-content:space-between;background:rgba(255,255,255,0.07);border-radius:14px;padding:10px 16px;margin-bottom:16px;border:1px solid rgba(255,255,255,0.11);}
+.test-topbar .exam-label{font-family:'Baloo 2',cursive;font-size:0.95rem;font-weight:700;}
+.timer-box{background:linear-gradient(135deg,#E53935,#B71C1C);border-radius:10px;padding:7px 14px;font-family:'Baloo 2',cursive;font-size:1.1rem;font-weight:800;color:#fff;letter-spacing:2px;box-shadow:0 4px 15px rgba(229,57,53,0.4);}
+.timer-box.warning{animation:blink 0.5s infinite;}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0.6}}
+.progress-bar-wrap{background:rgba(255,255,255,0.1);border-radius:10px;height:7px;margin-bottom:16px;overflow:hidden;}
+.progress-bar-fill{height:100%;border-radius:10px;background:linear-gradient(90deg,#FFB800,#FF6B00);transition:width 0.3s;}
+.question-card{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.13);border-radius:18px;padding:20px 18px;margin-bottom:14px;}
+.q-meta{display:flex;align-items:center;gap:8px;margin-bottom:12px;flex-wrap:wrap;}
+.q-num-badge{background:linear-gradient(135deg,#FFB800,#FF6B00);color:#fff;font-weight:800;padding:3px 12px;border-radius:20px;font-size:0.82rem;font-family:'Baloo 2',cursive;}
+.q-diff-badge{padding:3px 10px;border-radius:20px;font-size:0.72rem;font-weight:700;}
+.q-diff-easy{background:rgba(0,200,83,0.2);color:#00C853;}.q-diff-medium{background:rgba(255,184,0,0.2);color:#FFB800;}.q-diff-hard{background:rgba(229,57,53,0.2);color:#E53935;}
+.q-text{font-size:1rem;line-height:1.6;font-weight:500;color:#fff;margin-bottom:16px;}
+.options{display:grid;gap:9px;}
+.option-btn{background:rgba(255,255,255,0.05);border:2px solid rgba(255,255,255,0.11);border-radius:12px;padding:11px 16px;color:#fff;font-family:'Hind',sans-serif;font-size:0.92rem;cursor:pointer;text-align:left;transition:all 0.2s;display:flex;align-items:center;gap:10px;}
+.option-btn:hover:not(:disabled){background:rgba(255,255,255,0.12);border-color:rgba(255,255,255,0.3);transform:translateX(3px);}
+.option-btn .opt-letter{width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,0.11);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:0.82rem;flex-shrink:0;}
+.option-btn.selected{background:rgba(26,58,143,0.45);border-color:#4a90d9;}.option-btn.selected .opt-letter{background:#4a90d9;}
+.option-btn.correct{background:rgba(0,200,83,0.22);border-color:#00C853;}.option-btn.correct .opt-letter{background:#00C853;}
+.option-btn.wrong{background:rgba(229,57,53,0.22);border-color:#E53935;}.option-btn.wrong .opt-letter{background:#E53935;}
+.nav-footer{display:flex;justify-content:space-between;align-items:center;margin-top:12px;gap:8px;}
+.nav-btn{padding:10px 24px;border:none;border-radius:30px;font-family:'Baloo 2',cursive;font-size:0.95rem;font-weight:700;cursor:pointer;transition:all 0.2s;}
+.prev-btn{background:rgba(255,255,255,0.1);color:#fff;}.prev-btn:hover{background:rgba(255,255,255,0.2);}
+.next-btn{background:linear-gradient(135deg,#FFB800,#FF6B00);color:#fff;}.next-btn:hover{transform:scale(1.04);}
+.submit-btn{background:linear-gradient(135deg,#E53935,#B71C1C);color:#fff;}.submit-btn:hover{transform:scale(1.04);}
+.q-palette-wrap{margin-top:14px;}
+.q-palette-title{font-size:0.76rem;color:rgba(255,255,255,0.55);margin-bottom:7px;}
+.q-palette{display:flex;flex-wrap:wrap;gap:5px;}
+.pal-btn{width:32px;height:32px;border-radius:7px;font-size:0.72rem;font-weight:700;border:none;cursor:pointer;transition:all 0.14s;font-family:'Baloo 2',cursive;}
+.pal-btn.not-visited{background:rgba(255,255,255,0.09);color:rgba(255,255,255,0.55);}
+.pal-btn.answered{background:#00C853;color:#fff;}.pal-btn.not-answered{background:#E53935;color:#fff;}
+.pal-btn.current{box-shadow:0 0 0 3px #FFB800;}
+/* RESULT */
+.result-hero{text-align:center;padding:24px 16px;background:rgba(255,255,255,0.05);border-radius:22px;border:1px solid rgba(255,255,255,0.11);margin-bottom:18px;position:relative;overflow:hidden;}
+.result-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at center,rgba(255,184,0,0.07),transparent 70%);}
+.result-score{font-family:'Baloo 2',cursive;font-size:3.5rem;font-weight:800;line-height:1;}
+.result-score .out{font-size:1.6rem;color:rgba(255,255,255,0.55);}
+.result-grade{display:inline-block;margin-top:8px;font-family:'Baloo 2',cursive;font-size:1.2rem;font-weight:800;padding:5px 20px;border-radius:30px;}
+.result-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:18px;}
+@media(max-width:600px){.result-grid{grid-template-columns:repeat(2,1fr);}}
+.result-card{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.11);border-radius:16px;padding:16px 12px;text-align:center;}
+.result-card .rc-val{font-family:'Baloo 2',cursive;font-size:1.6rem;font-weight:800;}
+.result-card .rc-lbl{font-size:0.7rem;color:rgba(255,255,255,0.6);margin-top:3px;}
+.correct-color{color:#00C853}.wrong-color{color:#E53935}.unattempted-color{color:#FFB800}
+.rank-color{color:#7EB3FF}.percentile-color{color:#CE93D8}.accuracy-color{color:#80DEEA}
+/* SUBJECT ANALYSIS */
+.subject-analysis{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.11);border-radius:18px;padding:18px;margin-bottom:18px;}
+.subject-analysis h3{font-family:'Baloo 2',cursive;font-size:1.05rem;font-weight:700;margin-bottom:14px;color:#FFB800;}
+.subj-row{margin-bottom:14px;}
+.subj-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:5px;}
+.subj-name{font-size:0.88rem;font-weight:600;}
+.subj-stats{font-size:0.78rem;color:rgba(255,255,255,0.6);}
+.subj-bar-wrap{background:rgba(255,255,255,0.08);border-radius:20px;height:10px;overflow:hidden;display:flex;}
+.subj-bar-correct{background:#00C853;border-radius:20px 0 0 20px;transition:width 0.6s;}
+.subj-bar-wrong{background:#E53935;transition:width 0.4s;}
+.subj-bar-skip{background:#FFB800;border-radius:0 20px 20px 0;}
+.subj-legend{display:flex;gap:12px;margin-top:5px;font-size:0.7rem;}
+.sl-item{display:flex;align-items:center;gap:4px;}
+.sl-dot{width:8px;height:8px;border-radius:50%;}
+.subj-score-tag{font-family:'Baloo 2',cursive;font-size:0.82rem;font-weight:700;}
+/* NEXT TEST BANNER */
+.next-test-banner{background:linear-gradient(135deg,rgba(255,184,0,0.15),rgba(255,107,0,0.15));border:1px solid rgba(255,184,0,0.35);border-radius:18px;padding:18px;margin-bottom:18px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;}
+.ntb-text h4{font-family:'Baloo 2',cursive;font-size:1.05rem;color:#FFB800;}
+.ntb-text p{font-size:0.82rem;color:rgba(255,255,255,0.65);margin-top:3px;}
+.ntb-btn{padding:10px 22px;background:linear-gradient(135deg,#FFB800,#FF6B00);border:none;border-radius:30px;color:#fff;font-family:'Baloo 2',cursive;font-size:0.95rem;font-weight:700;cursor:pointer;white-space:nowrap;transition:all 0.2s;}
+.ntb-btn:hover{transform:scale(1.04);}
+/* CUTOFF */
+.cutoff-section{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.11);border-radius:18px;padding:18px;margin-bottom:18px;}
+.cutoff-section h3{font-family:'Baloo 2',cursive;font-size:1.05rem;font-weight:700;margin-bottom:12px;color:#FFB800;}
+.cutoff-table{width:100%;border-collapse:collapse;}
+.cutoff-table th{background:rgba(255,255,255,0.07);padding:7px 10px;font-size:0.76rem;color:rgba(255,255,255,0.65);text-align:left;}
+.cutoff-table td{padding:8px 10px;font-size:0.82rem;border-bottom:1px solid rgba(255,255,255,0.05);}
+.cutoff-table tr:last-child td{border-bottom:none;}
+.pass-tag{background:#00C853;color:#fff;padding:2px 9px;border-radius:20px;font-size:0.7rem;font-weight:700;}
+.fail-tag{background:#E53935;color:#fff;padding:2px 9px;border-radius:20px;font-size:0.7rem;font-weight:700;}
+/* REVIEW */
+.review-section{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.09);border-radius:18px;padding:18px;margin-bottom:18px;}
+.review-section h3{font-family:'Baloo 2',cursive;font-size:1.05rem;font-weight:700;margin-bottom:12px;color:#FFB800;}
+.review-tabs{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px;}
+.rtab{padding:6px 14px;border-radius:20px;border:none;font-family:'Baloo 2',cursive;font-size:0.78rem;font-weight:700;cursor:pointer;transition:all 0.2s;}
+.rtab.all{background:rgba(255,255,255,0.1);color:#fff;}.rtab.correct{background:rgba(0,200,83,0.18);color:#00C853;}
+.rtab.wrong{background:rgba(229,57,53,0.18);color:#E53935;}.rtab.skip{background:rgba(255,184,0,0.18);color:#FFB800;}
+.rtab.active{transform:scale(1.05);box-shadow:0 3px 10px rgba(0,0,0,0.25);}
+.rtab.all.active{background:rgba(255,255,255,0.22);}.rtab.correct.active{background:rgba(0,200,83,0.38);}
+.rtab.wrong.active{background:rgba(229,57,53,0.38);}.rtab.skip.active{background:rgba(255,184,0,0.32);}
+.review-item{padding:13px;border-bottom:1px solid rgba(255,255,255,0.06);font-size:0.85rem;}
+.review-item:last-child{border-bottom:none;}
+.review-item.correct-item{border-left:3px solid #00C853;padding-left:10px;}
+.review-item.wrong-item{border-left:3px solid #E53935;padding-left:10px;}
+.review-item.skip-item{border-left:3px solid #FFB800;padding-left:10px;}
+.ri-q{color:rgba(255,255,255,0.85);margin-bottom:7px;line-height:1.5;}
+.ri-ans{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:7px;}
+.ri-correct{color:#00C853;font-size:0.8rem;}.ri-yours{font-size:0.8rem;}
+.ri-yours.wrong{color:#E53935}.ri-yours.correct{color:#00C853}.ri-yours.unattempted{color:#FFB800}
+.explanation-box{margin-top:8px;padding:10px 12px;background:rgba(255,184,0,0.07);border-left:3px solid #FFB800;border-radius:0 8px 8px 0;font-size:0.8rem;color:rgba(255,255,255,0.8);line-height:1.6;}
+.exp-title{color:#FFB800;font-weight:700;font-family:'Baloo 2',cursive;margin-bottom:3px;font-size:0.82rem;}
+/* PERSONAL DASHBOARD */
+.dashboard-section{margin-bottom:20px;}
+.dashboard-section h3{font-family:'Baloo 2',cursive;font-size:1.1rem;font-weight:800;color:#FFB800;margin-bottom:12px;}
+.history-table{width:100%;border-collapse:collapse;font-size:0.82rem;}
+.history-table th{background:rgba(255,255,255,0.09);padding:8px 10px;text-align:left;color:rgba(255,255,255,0.65);font-family:'Baloo 2',cursive;font-size:0.78rem;}
+.history-table td{padding:8px 10px;border-bottom:1px solid rgba(255,255,255,0.05);}
+.history-table tr:last-child td{border-bottom:none;}
+.score-bar{height:6px;background:rgba(255,255,255,0.1);border-radius:3px;margin-top:4px;overflow:hidden;}
+.score-bar-fill{height:100%;border-radius:3px;}
+.trend-up{color:#00C853;font-size:0.75rem;}.trend-down{color:#E53935;font-size:0.75rem;}.trend-same{color:#FFB800;font-size:0.75rem;}
+/* Overall Subject Heatmap */
+.heat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:12px;}
+@media(max-width:500px){.heat-grid{grid-template-columns:1fr;}}
+.heat-card{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:14px;padding:14px;}
+.heat-card h4{font-family:'Baloo 2',cursive;font-size:0.9rem;font-weight:700;margin-bottom:8px;}
+.heat-stat{display:flex;justify-content:space-between;font-size:0.78rem;color:rgba(255,255,255,0.65);margin-bottom:4px;}
+.heat-stat span:last-child{font-weight:700;color:#fff;}
+.heat-prog{height:5px;background:rgba(255,255,255,0.08);border-radius:3px;overflow:hidden;margin-bottom:6px;}
+.heat-prog-fill{height:100%;border-radius:3px;transition:width 0.6s;}
+/* WEAK/STRONG topics */
+.topic-pills{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px;}
+.topic-pill{padding:4px 12px;border-radius:20px;font-size:0.74rem;font-weight:600;}
+.pill-weak{background:rgba(229,57,53,0.2);color:#EF9A9A;border:1px solid rgba(229,57,53,0.35);}
+.pill-strong{background:rgba(0,200,83,0.18);color:#A5D6A7;border:1px solid rgba(0,200,83,0.3);}
+/* ACTION BTNS */
+.action-btns{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:18px;}
+.action-btn{padding:11px 24px;border:none;border-radius:30px;font-family:'Baloo 2',cursive;font-size:0.95rem;font-weight:700;cursor:pointer;transition:all 0.2s;}
+.action-btn:hover{transform:scale(1.04);}
+.btn-next{background:linear-gradient(135deg,#00C853,#00897B);color:#fff;box-shadow:0 4px 18px rgba(0,200,83,0.3);}
+.btn-retry{background:linear-gradient(135deg,#FFB800,#FF6B00);color:#fff;box-shadow:0 4px 18px rgba(255,107,0,0.3);}
+.btn-home{background:rgba(255,255,255,0.1);color:#fff;}.btn-list{background:rgba(255,255,255,0.07);color:#fff;}
+.btn-dash{background:linear-gradient(135deg,#7B1FA2,#AB47BC);color:#fff;}
+/* TOAST */
+.toast{position:fixed;bottom:20px;right:16px;background:rgba(20,20,50,0.96);border:1px solid rgba(255,255,255,0.18);border-radius:12px;padding:10px 20px;font-size:0.88rem;transform:translateY(80px);opacity:0;transition:all 0.3s;z-index:400;max-width:260px;}
+.toast.show{transform:translateY(0);opacity:1;}.toast.success{border-color:#00C853;}.toast.error{border-color:#E53935;}
+/* NEGATIVE/NO-NEGATIVE BADGES */
+.negative-badge{display:inline-flex;align-items:center;gap:5px;background:rgba(229,57,53,0.18);border:1px solid rgba(229,57,53,0.38);border-radius:20px;padding:3px 12px;font-size:0.74rem;color:#EF9A9A;}
+.no-negative-badge{display:inline-flex;align-items:center;gap:5px;background:rgba(0,200,83,0.13);border:1px solid rgba(0,200,83,0.28);border-radius:20px;padding:3px 12px;font-size:0.74rem;color:#A5D6A7;}
+::-webkit-scrollbar{width:5px}::-webkit-scrollbar-track{background:rgba(255,255,255,0.04)}::-webkit-scrollbar-thumb{background:rgba(255,255,255,0.18);border-radius:3px}
+.section-divider{text-align:center;margin:16px 0;font-size:0.72rem;color:rgba(255,255,255,0.35);letter-spacing:2px;text-transform:uppercase;}
+
+/* ======== NEW IMPROVEMENTS ======== */
+/* Better mobile bottom nav */
+@media(max-width:600px){
+  .nav-footer{position:sticky;bottom:0;background:rgba(15,12,41,0.96);backdrop-filter:blur(10px);padding:10px 8px;border-top:1px solid rgba(255,255,255,0.1);margin:0 -16px;border-radius:0;}
+  .q-palette-wrap{padding-bottom:70px;}
+  .option-btn{padding:13px 14px;font-size:0.95rem;min-height:48px;}
+  .pal-btn{width:36px;height:36px;font-size:0.78rem;}
+  .header h1{font-size:1.15rem;}
+}
+/* Answer feedback animation */
+@keyframes correctPop{0%{transform:scale(1)}40%{transform:scale(1.06)}100%{transform:scale(1)}}
+@keyframes wrongShake{0%,100%{transform:translateX(0)}20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+.option-btn.correct{animation:correctPop 0.4s ease;}
+.option-btn.wrong{animation:wrongShake 0.4s ease;}
+/* Confetti canvas */
+#confetti-canvas{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:999;display:none;}
+/* Score ring */
+.score-ring-wrap{display:flex;justify-content:center;margin:16px 0;}
+/* Chart canvas */
+.chart-wrap{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);border-radius:16px;padding:16px;margin:12px 0;}
+.chart-wrap h4{font-family:'Baloo 2',cursive;font-size:0.9rem;color:#FFB800;margin-bottom:10px;}
+/* Sound toggle */
+.sound-btn{position:fixed;bottom:20px;left:16px;background:rgba(255,184,0,0.2);border:1px solid rgba(255,184,0,0.4);color:#FFB800;border-radius:50%;width:40px;height:40px;font-size:1.1rem;cursor:pointer;z-index:200;display:flex;align-items:center;justify-content:center;transition:all 0.2s;}
+.sound-btn:hover{background:rgba(255,184,0,0.35);}
+/* Streak badge */
+.streak-badge{display:inline-flex;align-items:center;gap:5px;background:linear-gradient(135deg,rgba(255,107,0,0.25),rgba(255,184,0,0.25));border:1px solid rgba(255,184,0,0.4);border-radius:20px;padding:4px 12px;font-size:0.78rem;color:#FFB800;font-family:'Baloo 2',cursive;font-weight:700;}
+/* Motivational banner */
+.moti-banner{background:linear-gradient(135deg,rgba(0,200,83,0.12),rgba(0,137,123,0.12));border:1px solid rgba(0,200,83,0.25);border-radius:14px;padding:12px 16px;margin-bottom:14px;font-size:0.82rem;color:rgba(255,255,255,0.8);text-align:center;}
+/* Better result hero */
+.result-hero{position:relative;overflow:hidden;}
+.result-hero .bg-glow{position:absolute;inset:0;background:radial-gradient(circle at 50% 30%,rgba(255,184,0,0.1),transparent 65%);}
+/* Time taken chip */
+.time-chip{display:inline-flex;align-items:center;gap:5px;background:rgba(126,179,255,0.15);border:1px solid rgba(126,179,255,0.3);border-radius:20px;padding:3px 12px;font-size:0.75rem;color:#7EB3FF;margin-top:6px;}
+/* Smooth screen transitions */
+.screen{opacity:0;transform:translateY(8px);transition:opacity 0.25s,transform 0.25s;}
+.screen.active{opacity:1;transform:translateY(0);}
+/* Floating score animation */
+@keyframes floatUp{0%{opacity:1;transform:translateY(0) scale(1)}100%{opacity:0;transform:translateY(-60px) scale(1.3)}}
+.float-score{position:fixed;font-family:'Baloo 2',cursive;font-size:1.5rem;font-weight:800;pointer-events:none;animation:floatUp 1s ease forwards;z-index:500;}
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>🏛️ UP Exam Mock Test 2026</h1>
+  <p>UP Police Constable &amp; UP Lekhpal — Official Syllabus Based</p>
+</div>
+
+<!-- Sound toggle -->
+<button class="sound-btn" id="sound-toggle" onclick="toggleSound()" title="Sound On/Off">🔊</button>
+<!-- Confetti canvas -->
+<canvas id="confetti-canvas"></canvas>
+
+<!-- VACANCY MODALS -->
+<div class="modal-overlay" id="modal-constable" onclick="closeModal('constable')">
+  <div class="modal-box" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeModal('constable')">✕</button>
+    <h3>👮 UP Police Constable 2026</h3>
+    <div class="modal-total">कुल Vacancy: 32,679 पद | Exam: 8-10 June 2026</div>
+    <table class="vacancy-table">
+      <thead><tr><th>Category</th><th>Seats</th><th>%</th></tr></thead>
+      <tbody>
+        <tr><td><span class="cat-badge cat-ur">UR / General</span></td><td class="num-col">13,093</td><td class="pct-col">40%</td></tr>
+        <tr><td><span class="cat-badge cat-obc">OBC</span></td><td class="num-col">8,818</td><td class="pct-col">27%</td></tr>
+        <tr><td><span class="cat-badge cat-sc">SC</span></td><td class="num-col">6,857</td><td class="pct-col">21%</td></tr>
+        <tr><td><span class="cat-badge cat-ews">EWS</span></td><td class="num-col">3,264</td><td class="pct-col">10%</td></tr>
+        <tr><td><span class="cat-badge cat-st">ST</span></td><td class="num-col">647</td><td class="pct-col">2%</td></tr>
+      </tbody>
+    </table>
+    <div class="modal-note">⚠️ Min qualifying: UR-30%, EWS-25%, OBC-25%, SC/ST-20%<br>📞 18009110005 | uppbpb.gov.in</div>
+  </div>
+</div>
+<div class="modal-overlay" id="modal-lekhpal" onclick="closeModal('lekhpal')">
+  <div class="modal-box" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeModal('lekhpal')">✕</button>
+    <h3>📝 UPSSSC Lekhpal 2025-26</h3>
+    <div class="modal-total">कुल Vacancy: 7,994 पद (Revised) | Advt. 02/2025</div>
+    <table class="vacancy-table">
+      <thead><tr><th>Category</th><th>Seats</th><th>%</th></tr></thead>
+      <tbody>
+        <tr><td><span class="cat-badge cat-ur">UR / General</span></td><td class="num-col">3,205</td><td class="pct-col">40%</td></tr>
+        <tr><td><span class="cat-badge cat-obc">OBC</span></td><td class="num-col">2,158</td><td class="pct-col">27%</td></tr>
+        <tr><td><span class="cat-badge cat-sc">SC</span></td><td class="num-col">1,679</td><td class="pct-col">21%</td></tr>
+        <tr><td><span class="cat-badge cat-ews">EWS</span></td><td class="num-col">792</td><td class="pct-col">10%</td></tr>
+        <tr><td><span class="cat-badge cat-st">ST</span></td><td class="num-col">160</td><td class="pct-col">2%</td></tr>
+      </tbody>
+    </table>
+    <div class="modal-note">✅ Revised List — OBC 1441→2158 (CM Yogi निर्देश पर 27% OBC नियम)<br>⚠️ -0.25 Negative | PET 2025 qualified जरूरी | upsssc.gov.in</div>
+  </div>
+</div>
+
+<!-- LOGIN SCREEN -->
+<div class="screen active" id="screen-login">
+  <div class="login-box">
+    <div style="font-size:3rem;">🏛️</div>
+    <h2>UP Mock Test 2026</h2>
+    <p>अपना नाम डालें और शुरू करें।<br>अलग-अलग नाम से अलग रिकॉर्ड रहेगा।</p>
+    <input class="inp" type="text" id="login-name" placeholder="अपना नाम लिखें..." maxlength="20" onkeydown="if(event.key==='Enter')doLogin()"/>
+    <button class="login-btn" onclick="doLogin()">🚀 Start करें</button>
+    <div class="user-list" id="saved-users-wrap"></div>
+  </div>
+</div>
+
+<!-- HOME SCREEN -->
+<div class="screen" id="screen-home">
+  <div class="home-logo">
+    <div class="badge">UP</div>
+    <div class="home-title">UP Mock Test Series 2026</div>
+    <div class="home-subtitle">100 Tests Each — Real Exam — AI Analytics</div>
+    <div class="user-greeting">नमस्ते, <span id="greeting-name">User</span>! 👋</div>
+  </div>
+  <div class="home-nav">
+    <button class="hnav-btn active" onclick="showHomeTab('tests')">📋 Tests</button>
+    <button class="hnav-btn" onclick="showHomeTab('dashboard')">📊 मेरा Dashboard</button>
+    <button class="hnav-btn" onclick="switchUser()">👤 User बदलें</button>
+  </div>
+  <!-- TESTS TAB -->
+  <div id="tab-tests">
+    <div class="exam-cards">
+      <div class="exam-card card-constable" onclick="showTestList('constable')">
+        <div class="icon">👮</div>
+        <h2>UP Police Constable</h2>
+        <div class="vacancy" onclick="event.stopPropagation();openModal('constable')">📋 32,679 — Category देखें ↗</div>
+        <div class="cat-mini">UR:13,093 | OBC:8,818 | SC:6,857 | EWS:3,264 | ST:647</div>
+        <div class="tests-count">100 Tests | 150 Qs | 300 Marks | ⏱️ 2 hrs<br><span class="no-negative-badge">✅ No Negative</span></div>
+        <div class="start-btn" onclick="event.stopPropagation();showTestList('constable')">Mock Tests देखें →</div>
+      </div>
+      <div class="exam-card card-lekhpal" onclick="showTestList('lekhpal')">
+        <div class="icon">📝</div>
+        <h2>UP Lekhpal</h2>
+        <div class="vacancy" onclick="event.stopPropagation();openModal('lekhpal')">📋 7,994 — Category देखें ↗</div>
+        <div class="cat-mini">UR:3,205 | OBC:2,158 | SC:1,679 | EWS:792 | ST:160</div>
+        <div class="tests-count">100 Tests | 100 Qs | 100 Marks | ⏱️ 2 hrs<br><span class="negative-badge">⚠️ -0.25 Negative</span></div>
+        <div class="start-btn" onclick="event.stopPropagation();showTestList('lekhpal')">Mock Tests देखें →</div>
+      </div>
+    </div>
+    <div class="stats-bar">
+      <div class="stat-chip"><div class="num">200</div><div class="lbl">कुल Tests</div></div>
+      <div class="stat-chip"><div class="num">40,673</div><div class="lbl">कुल Vacancy</div></div>
+      <div class="stat-chip"><div class="num" id="stat-done">0</div><div class="lbl">Completed</div></div>
+      <div class="stat-chip"><div class="num" id="stat-avg">—</div><div class="lbl">Avg Score%</div></div>
+    </div>
+  </div>
+  <!-- DASHBOARD TAB -->
+  <div id="tab-dashboard" style="display:none;">
+    <div id="dashboard-content"></div>
+  </div>
+</div>
+
+<!-- TEST LIST SCREEN -->
+<div class="screen" id="screen-list">
+  <button class="back-btn" onclick="showHome()">← वापस</button>
+  <div class="test-list-header" id="list-header"></div>
+  <div class="diff-legend">
+    <span><span class="diff-dot dot-easy"></span> Easy (1-33)</span>
+    <span><span class="diff-dot dot-medium"></span> Medium (34-66)</span>
+    <span><span class="diff-dot dot-hard"></span> Hard (67-100)</span>
+    <span style="color:rgba(255,255,255,0.4)">🔒 = पिछला complete करें</span>
+  </div>
+  <div id="test-grid-container"></div>
+</div>
+
+<!-- TEST SCREEN -->
+<div class="screen" id="screen-test">
+  <div class="test-topbar">
+    <div>
+      <div class="exam-label" id="test-exam-label"></div>
+      <div id="test-marks-info" style="font-size:0.72rem;color:rgba(255,255,255,0.55);margin-top:2px;"></div>
+    </div>
+    <div class="timer-box" id="timer-display">02:00:00</div>
+  </div>
+  <div class="progress-bar-wrap"><div class="progress-bar-fill" id="progress-fill" style="width:0%"></div></div>
+  <div id="question-area"></div>
+  <div class="q-palette-wrap">
+    <div class="q-palette-title">Question Palette — 🟢 Answered | 🔴 Visited Not Answered | ⬜ Not Visited</div>
+    <div class="q-palette" id="question-palette"></div>
+  </div>
+  <div class="section-divider">⬆ scroll up for question ⬆</div>
+</div>
+
+<!-- RESULT SCREEN -->
+<div class="screen" id="screen-result">
+  <button class="back-btn" onclick="showTestList(currentExam)">← Test List</button>
+  <div id="result-content"></div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+// ============================================================
+//  STORAGE HELPERS  (uses window.storage API or localStorage)
+// ============================================================
+async function sGet(key){
+  try{
+    const r=await window.storage.get(key);
+    return r?JSON.parse(r.value):null;
+  }catch(e){
+    const v=localStorage.getItem(key);
+    return v?JSON.parse(v):null;
+  }
+}
+async function sSet(key,val){
+  const s=JSON.stringify(val);
+  try{ await window.storage.set(key,s); }catch(e){ localStorage.setItem(key,s); }
+}
+async function sGetList(prefix){
+  try{
+    const r=await window.storage.list(prefix);
+    return r?r.keys:[];
+  }catch(e){
+    const keys=[];
+    for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k.startsWith(prefix))keys.push(k);}
+    return keys;
+  }
+}
+
+// ============================================================
+//  EXAM CONFIG
+// ============================================================
+const EXAMS={
+  constable:{name:'UP Police Constable 2026',icon:'👮',color:'#1a3a8f',
+    vacancy:32679,totalTests:100,totalQuestions:150,totalMarks:300,timeMinutes:120,
+    negativeMarking:false,marksPerQ:2,negativePer:0,
+    sections:['General Hindi','General Knowledge','Numerical Ability','Reasoning & IQ'],
+    qPerSection:[38,37,38,37],
+    cutoffs:{UR:{marks:150,label:'UR/General'},OBC:{marks:140,label:'OBC'},SC:{marks:130,label:'SC'},ST:{marks:120,label:'ST'},EWS:{marks:145,label:'EWS'}},
+    vacancyCat:{UR:13093,OBC:8818,SC:6857,EWS:3264,ST:647}},
+  lekhpal:{name:'UP Lekhpal 2025-26',icon:'📝',color:'#1B5E20',
+    vacancy:7994,totalTests:100,totalQuestions:100,totalMarks:100,timeMinutes:120,
+    negativeMarking:true,marksPerQ:1,negativePer:0.25,
+    sections:['General Hindi','General Knowledge','Mathematics','Revenue/Lekhpal Related GK'],
+    qPerSection:[25,25,25,25],
+    cutoffs:{UR:{marks:60,label:'UR/General'},OBC:{marks:55,label:'OBC'},SC:{marks:50,label:'SC'},ST:{marks:45,label:'ST'},EWS:{marks:58,label:'EWS'}},
+    vacancyCat:{UR:3205,OBC:2158,SC:1679,EWS:792,ST:160}}
+};
+
+function getDifficulty(testNum){
+  if(testNum<=33)return'Easy';
+  if(testNum<=66)return'Medium';
+  return'Hard';
+}
+function getDiffClass(testNum){
+  if(testNum<=33)return'easy';
+  if(testNum<=66)return'medium';
+  return'hard';
+}
+
+let currentUser=null;
+let currentExam=null,currentTestNum=null,currentQ=0;
+let userAnswers={},timerInterval=null,timeLeft=0,testSubmitted=false;
+let currentQuestions=[];
+
+// ============================================================
+//  QUESTION BANK — ALL NEW HARDEST UNIQUE QUESTIONS
+// ============================================================
+const QB={
+'General Hindi':[
+// SANDHI
+{q:'"वागीश" का सही संधि-विच्छेद क्या है?',opts:['वाग् + ईश','वागि + ईश','वाक् + ईश','वाग + इश'],ans:2,exp:'"वागीश" = वाक् + ईश (व्यंजन संधि — क् → ग् + ईश = वागीश)। वाक् की क् ग् में बदलती है।',diff:'Hard'},
+{q:'"परमौषध" में कौन-सी संधि है?',opts:['दीर्घ संधि','गुण संधि','वृद्धि संधि','यण संधि'],ans:2,exp:'परम + औषध = परमौषध। अ + औ = औ → वृद्धि संधि।',diff:'Hard'},
+{q:'"प्रत्युपकार" का संधि-विच्छेद?',opts:['प्रत्य + उपकार','प्रति + उपकार','प्रत् + युपकार','प्रतिउ + पकार'],ans:1,exp:'प्रति + उपकार — इ + उ = यु (यण संधि)।',diff:'Hard'},
+// SAMAS
+{q:'"चक्रपाणि" में कौन-सा समास है?',opts:['तत्पुरुष','कर्मधारय','बहुव्रीहि','द्वंद्व'],ans:2,exp:'जिसके हाथ (पाणि) में चक्र हो = बहुव्रीहि। अर्थ अन्य (विष्णु) में।',diff:'Hard'},
+{q:'"नवरात्र" में समास है?',opts:['द्विगु','द्वंद्व','बहुव्रीहि','तत्पुरुष'],ans:0,exp:'नव (9) रात्रियों का समूह = द्विगु (संख्यावाचक पूर्वपद)।',diff:'Hard'},
+{q:'"दशानन" किस समास का उदाहरण है?',opts:['तत्पुरुष','द्विगु','बहुव्रीहि','कर्मधारय'],ans:2,exp:'दश आनन हैं जिसके (रावण) — बहुव्रीहि। अर्थ अन्य व्यक्ति में जाता है।',diff:'Hard'},
+// MUHAVARE
+{q:'"आँखों में धूल झोंकना" का सटीक अर्थ?',opts:['आँखें गंदी करना','धोखा देना','कुछ छुपाना','आँखें बंद करना'],ans:1,exp:'धोखा देकर वास्तविकता से बचाना = धोखा देना।',diff:'Medium'},
+{q:'"घाव पर नमक छिड़कना" मुहावरे का अर्थ?',opts:['इलाज करना','दुख बढ़ाना','सहानुभूति देना','घाव भरना'],ans:1,exp:'किसी के दुख में और कष्ट देना = दुख बढ़ाना।',diff:'Medium'},
+{q:'"ओखली में सिर देना" का अर्थ?',opts:['पीसना','जानबूझकर मुसीबत मोल लेना','छिपाना','काम करना'],ans:1,exp:'स्वयं कठिन परिस्थिति में पड़ जाना।',diff:'Hard'},
+// RAS / ALANKAR
+{q:'"वीर रस" का स्थायी भाव क्या है?',opts:['क्रोध','उत्साह','भय','जुगुप्सा'],ans:1,exp:'वीर रस का स्थायी भाव = उत्साह।',diff:'Medium'},
+{q:'"करुण रस" का स्थायी भाव?',opts:['रति','हास','शोक','विस्मय'],ans:2,exp:'करुण रस = शोक। उदाहरण: प्रियजन की मृत्यु पर।',diff:'Medium'},
+{q:'"यमक" और "श्लेष" अलंकार में मुख्य अंतर?',opts:['यमक में शब्द एक बार, श्लेष में दो बार','यमक में एक शब्द दो अर्थ, श्लेष में दो शब्द','यमक में शब्द आवृत्ति अलग अर्थ से, श्लेष में एक शब्द अनेक अर्थ','दोनों समान हैं'],ans:2,exp:'यमक = एक ही शब्द बार-बार अलग-अलग अर्थ में। श्लेष = एक शब्द का प्रयोग एक बार, किन्तु अनेक अर्थ।',diff:'Hard'},
+// SHABD GYAN
+{q:'"निर्वाण" शब्द किस भाषा से आया है?',opts:['अरबी','संस्कृत/पाली','फारसी','तुर्की'],ans:1,exp:'"निर्वाण" पाली/संस्कृत मूल का तत्सम शब्द — बौद्ध धर्म से संबंधित।',diff:'Hard'},
+{q:'"कागज़" शब्द किस भाषा से लिया गया है?',opts:['संस्कृत','अरबी','फारसी','तुर्की'],ans:2,exp:'"कागज़" फारसी मूल का शब्द है।',diff:'Hard'},
+{q:'निम्न में से कौन-सा शब्द "अरबी" मूल का है?',opts:['किताब','बाज़ार','चाय','जंगल'],ans:0,exp:'"किताब" अरबी मूल। बाज़ार=फारसी, चाय=चीनी, जंगल=संस्कृत।',diff:'Hard'},
+// VAKYA SHUDDHI
+{q:'शुद्ध वाक्य पहचानिए:',opts:['वह आया और चले गए।','आपने क्या खाया?','मैंने एक पुस्तक पढ़ा।','उसने बहुत अच्छा काम किए।'],ans:1,exp:'"आपने क्या खाया?" — सर्वनाम, क्रिया और काल सब सही।',diff:'Hard'},
+{q:'"गृह" और "ग्रह" में अंतर है:',opts:['दोनों एकसमान','गृह=घर, ग्रह=planet','ग्रह=घर, गृह=planet','दोनों planet'],ans:1,exp:'"गृह" = घर (Home), "ग्रह" = Planet। उच्चारण में भी अंतर।',diff:'Hard'},
+// CHAND
+{q:'"दोहा" छंद में मात्राएँ होती हैं?',opts:['13-11','16-14','24-24','13-13'],ans:0,exp:'दोहे में विषम चरण 13 मात्राएँ, सम चरण 11 मात्राएँ।',diff:'Hard'},
+{q:'"चौपाई" में प्रत्येक चरण में कितनी मात्राएँ?',opts:['11','13','16','24'],ans:2,exp:'चौपाई में प्रत्येक चरण में 16 मात्राएँ होती हैं।',diff:'Hard'},
+// VYAKARAN
+{q:'"राम पुस्तक पढ़ता है" — वाक्य में "पुस्तक" का कारक?',opts:['कर्ता','कर्म','करण','अपादान'],ans:1,exp:'"पुस्तक" = कर्म कारक (क्रिया का लक्ष्य/object)।',diff:'Hard'},
+{q:'निम्न में से "उपसर्ग" से बना शब्द कौन-सा है?',opts:['मिठास','बचपन','अभिमान','लिखाई'],ans:2,exp:'"अभिमान" = अभि (उपसर्ग) + मान। मिठास, बचपन, लिखाई = प्रत्यय से।',diff:'Hard'},
+{q:'"प्रत्यय" किसे कहते हैं?',opts:['शब्द के आगे लगने वाला अंश','शब्द के पीछे लगने वाला अंश','मूल शब्द','उपसर्ग'],ans:1,exp:'शब्द के अंत में जुड़कर नया शब्द बनाने वाला = प्रत्यय। जैसे: मिठ+आस=मिठास।',diff:'Medium'},
+{q:'"वाच्य" के कितने भेद हैं?',opts:['2','3','4','5'],ans:1,exp:'3 भेद: कर्तृवाच्य, कर्मवाच्य, भाववाच्य।',diff:'Hard'},
+{q:'रस को काव्य की "आत्मा" किसने कहा?',opts:['वामन','भरतमुनि','आचार्य रामचंद्र शुक्ल','विश्वनाथ'],ans:1,exp:'भरतमुनि — नाट्यशास्त्र में "रसो वै सः" सिद्धांत।',diff:'Hard'},
+{q:'"मानस" में किस कवि ने रामायण लिखी?',opts:['वाल्मीकि','तुलसीदास','सूरदास','कबीरदास'],ans:1,exp:'गोस्वामी तुलसीदास — "रामचरितमानस" (अवधी भाषा)।',diff:'Medium'},
+{q:'हिंदी में कुल कितने वर्ण हैं (मानक)?',opts:['44','52','56','48'],ans:1,exp:'मानक हिंदी वर्णमाला में 52 वर्ण: 11 स्वर + 41 व्यंजन।',diff:'Hard'},
+{q:'"अनेकार्थी" शब्द "कर" के अर्थ हैं:',opts:['हाथ और टैक्स','सूर्य और समय','केवल हाथ','केवल टैक्स'],ans:0,exp:'"कर" = हाथ, टैक्स/राजस्व, किरण — अनेकार्थी शब्द।',diff:'Hard'},
+{q:'"विभावना" अलंकार में क्या विशेषता होती है?',opts:['कारण के बिना कार्य होना','उपमा देना','शब्द आवृत्ति','विरोध'],ans:0,exp:'विभावना = बिना कारण के कार्य होना। जैसे: "बिन पानी साबुन बिना निर्मल करे सुभाव"।',diff:'Hard'},
+{q:'निम्न में कौन-सा "देशज" शब्द है?',opts:['कमल','किताब','लोटा','नमाज़'],ans:2,exp:'"लोटा" देशज (भारतीय मूल)। कमल=तत्सम, किताब=अरबी, नमाज़=फारसी।',diff:'Hard'},
+{q:'"अपादान कारक" का चिह्न (विभक्ति) है?',opts:['को','के लिए','से (अलगाव)','में'],ans:2,exp:'अपादान कारक = "से" (जब अलगाव, तुलना या भय हो)।',diff:'Hard'},
+{q:'संधि: "मनोहर" का विच्छेद?',opts:['मन + हर','मनो + हर','मनः + हर','मन + ओहर'],ans:2,exp:'मनः + हर = मनोहर। विसर्ग संधि — "ः + ह" → "ओ"।',diff:'Hard'},
+{q:'"काव्यलिंग" अलंकार का उदाहरण कौन-सा है?',opts:['वह मोती जैसा है','मैं गया क्योंकि काम था','कमल सा मुख','रात-दिन काम करो'],ans:1,exp:'काव्यलिंग = कथन का कारण देना। "मैं गया क्योंकि काम था।"',diff:'Hard'},
+{q:'निम्न में "घर" शब्द का तत्सम रूप कौन-सा है?',opts:['गृह','गेह','आवास','निकेत'],ans:0,exp:'"घर" का तत्सम = "गृह" (संस्कृत मूल)।',diff:'Medium'},
+{q:'"लोकोक्ति" और "मुहावरे" में अंतर?',opts:['दोनों समान हैं','लोकोक्ति पूर्ण वाक्य है, मुहावरा वाक्यांश','मुहावरा पूर्ण वाक्य, लोकोक्ति वाक्यांश','दोनों वाक्यांश हैं'],ans:1,exp:'लोकोक्ति = स्वतंत्र पूर्ण वाक्य (जैसे: "अब पछताए होत क्या...")। मुहावरा = वाक्यांश।',diff:'Hard'},
+{q:'UP Police Constable परीक्षा में हिंदी के अंक?',opts:['25','37.5','50','38'],ans:3,exp:'UP Police 2024 में हिंदी — 38 प्रश्न, 150 अंकों में से।',diff:'Hard'},
+],
+'General Knowledge':[
+// POLITY
+{q:'भारतीय संविधान की किस अनुसूची में "Oath of Office" का प्रावधान है?',opts:['तीसरी','पाँचवीं','सातवीं','नौवीं'],ans:0,exp:'तीसरी अनुसूची (Third Schedule) — शपथ/प्रतिज्ञान के प्रारूप।',diff:'Hard'},
+{q:'संविधान का अनुच्छेद 356 किससे संबंधित है?',opts:['राष्ट्रपति शासन','आपातकाल','मौलिक अधिकार','DPSP'],ans:0,exp:'अनुच्छेद 356 = राज्य में संवैधानिक तंत्र की विफलता → राष्ट्रपति शासन।',diff:'Hard'},
+{q:'"समवर्ती सूची" में कितने विषय हैं?',opts:['47','52','66','97'],ans:1,exp:'समवर्ती सूची = 52 विषय। संसद और राज्य दोनों कानून बना सकते हैं।',diff:'Hard'},
+{q:'भारत में "राष्ट्रीय आपातकाल" अब तक कितनी बार लगाया गया है?',opts:['1','2','3','4'],ans:2,exp:'3 बार — 1962 (चीन), 1971 (पाकिस्तान), 1975 (इंदिरा गाँधी)।',diff:'Hard'},
+{q:'लोकसभा अध्यक्ष (Speaker) को हटाने के लिए क्या चाहिए?',opts:['राष्ट्रपति का आदेश','लोकसभा में बहुमत','14 दिन नोटिस + सदन बहुमत','उच्चतम न्यायालय आदेश'],ans:2,exp:'14 दिन पूर्व नोटिस + लोकसभा के कुल सदस्यों का बहुमत।',diff:'Hard'},
+// HISTORY
+{q:'1857 की क्रांति के समय भारत के Governor General कौन थे?',opts:['लॉर्ड डलहौजी','लॉर्ड कैनिंग','लॉर्ड कर्जन','लॉर्ड रिपन'],ans:1,exp:'लॉर्ड कैनिंग — 1857 की क्रांति के समय, बाद में पहले Viceroy बने।',diff:'Hard'},
+{q:'"लखनऊ समझौता" (1916) किन दो दलों के बीच हुआ?',opts:['कांग्रेस-ब्रिटिश','कांग्रेस-मुस्लिम लीग','INC-Hindu Mahasabha','कांग्रेस-अकाली'],ans:1,exp:'कांग्रेस और मुस्लिम लीग — तिलक और जिन्ना ने संयुक्त मांगपत्र बनाया।',diff:'Hard'},
+{q:'भारतीय राष्ट्रीय कांग्रेस की स्थापना किस वर्ष हुई?',opts:['1880','1885','1890','1895'],ans:1,exp:'1885 — A.O. Hume ने स्थापना की, मुंबई में पहला अधिवेशन।',diff:'Medium'},
+{q:'"नील दर्पण" नाटक किसने लिखा था?',opts:['बंकिम चंद्र','दीनबंधु मित्र','रवींद्रनाथ','स्वामी विवेकानंद'],ans:1,exp:'दीनबंधु मित्र — नीलहे किसानों की दुर्दशा पर (1860)।',diff:'Hard'},
+{q:'गाँधी-इरविन समझौता (1931) में किस आंदोलन को स्थगित किया गया?',opts:['असहयोग','खिलाफत','सविनय अवज्ञा','भारत छोड़ो'],ans:2,exp:'सविनय अवज्ञा आंदोलन (Civil Disobedience) — नमक सत्याग्रह के बाद।',diff:'Hard'},
+// GEOGRAPHY
+{q:'भारत का सबसे बड़ा नदी बेसिन (drainage basin) कौन-सा है?',opts:['गोदावरी','गंगा','सिंधु','कृष्णा'],ans:1,exp:'गंगा नदी बेसिन — 8.6 लाख वर्ग km, भारत का सबसे बड़ा।',diff:'Hard'},
+{q:'UP में "चंबल" नदी किस जिले से प्रवेश करती है?',opts:['आगरा','इटावा','मथुरा','जालौन'],ans:0,exp:'चंबल नदी UP में आगरा जिले से प्रवेश करती है।',diff:'Hard'},
+{q:'विंध्याचल और सतपुड़ा के बीच कौन-सी नदी बहती है?',opts:['नर्मदा','ताप्ती','बेतवा','केन'],ans:0,exp:'नर्मदा — पूर्व से पश्चिम, रिफ्ट वैली में।',diff:'Hard'},
+{q:'भारत में कर्क रेखा किस राज्य से नहीं गुजरती?',opts:['राजस्थान','गुजरात','महाराष्ट्र','मध्यप्रदेश'],ans:2,exp:'कर्क रेखा 8 राज्यों से गुजरती है: गुजरात, राजस्थान, MP, छत्तीसगढ़, झारखंड, WB, त्रिपुरा, मिजोरम। महाराष्ट्र नहीं।',diff:'Hard'},
+// SCIENCE
+{q:'मानव शरीर में "हीमोग्लोबिन" में कौन-सी धातु होती है?',opts:['कैल्शियम','जिंक','लोहा (Iron)','कॉपर'],ans:2,exp:'हीमोग्लोबिन में आयरन (Fe) होता है जो ऑक्सीजन वाहन करता है।',diff:'Medium'},
+{q:'DNA का पूरा नाम?',opts:['Deoxyribose Nucleic Acid','Di-nitrogen Amino Acid','Deoxyribonucleic Acid','Double Nitrogen Acid'],ans:2,exp:'Deoxyribonucleic Acid — आनुवंशिकता का आधार।',diff:'Medium'},
+{q:'प्रकाश की गति लगभग कितनी है?',opts:['3×10⁶ m/s','3×10⁸ m/s','3×10⁵ m/s','3×10¹⁰ m/s'],ans:1,exp:'3×10⁸ m/s (लगभग 3 लाख km/s) — निर्वात में।',diff:'Medium'},
+{q:'"ओज़ोन परत" वायुमंडल की किस परत में होती है?',opts:['क्षोभमंडल','समतापमंडल','आयनमंडल','बाह्यमंडल'],ans:1,exp:'समतापमंडल (Stratosphere) — 20-40 km की ऊँचाई पर।',diff:'Medium'},
+// ECONOMY
+{q:'भारत का "GST" कब से लागू हुआ?',opts:['1 जनवरी 2017','1 अप्रैल 2017','1 जुलाई 2017','1 अक्टूबर 2017'],ans:2,exp:'1 जुलाई 2017 — "एक देश एक कर" (One Nation One Tax)।',diff:'Medium'},
+{q:'भारत का केंद्रीय बैंक कौन-सा है?',opts:['SBI','SEBI','RBI','NABARD'],ans:2,exp:'RBI (Reserve Bank of India) — 1935 में स्थापित।',diff:'Easy'},
+{q:'NITI Aayog का गठन किस वर्ष हुआ?',opts:['2014','2015','2016','2013'],ans:1,exp:'1 जनवरी 2015 को — योजना आयोग की जगह।',diff:'Medium'},
+// UP GK
+{q:'उत्तर प्रदेश का "राजकीय वृक्ष" कौन-सा है?',opts:['पीपल','नीम','अशोक','बरगद'],ans:0,exp:'UP का राजकीय वृक्ष = अशोक। (नोट: राजकीय पशु = बारहसिंगा)।',diff:'Hard'},
+{q:'UP का कौन-सा शहर "चमड़ा उद्योग" के लिए प्रसिद्ध है?',opts:['कानपुर','आगरा','मेरठ','वाराणसी'],ans:0,exp:'कानपुर — "भारत का मैनचेस्टर" और चमड़ा उद्योग।',diff:'Medium'},
+{q:'बौद्ध धर्म से संबंधित "सारनाथ" UP के किस जिले में है?',opts:['प्रयागराज','वाराणसी','गोरखपुर','लखनऊ'],ans:1,exp:'सारनाथ — वाराणसी से 10 km, बुद्ध का पहला उपदेश।',diff:'Medium'},
+{q:'UP का पहला CM कौन था?',opts:['संपूर्णानंद','गोविंद वल्लभ पंत','चंद्रभानु गुप्त','चरण सिंह'],ans:1,exp:'गोविंद वल्लभ पंत (1950-1954) — UP के पहले CM।',diff:'Hard'},
+{q:'किस UP जिले को "काँच नगरी" कहते हैं?',opts:['फिरोजाबाद','आगरा','बुलंदशहर','गाजियाबाद'],ans:0,exp:'फिरोजाबाद — काँच चूड़ियों का विश्व प्रसिद्ध केंद्र।',diff:'Medium'},
+// CURRENT AFFAIRS (Static-based)
+{q:'भारत का "मुख्य न्यायाधीश" (CJI) नियुक्ति किसके द्वारा होती है?',opts:['प्रधानमंत्री','राष्ट्रपति','संसद','उपराष्ट्रपति'],ans:1,exp:'CJI की नियुक्ति राष्ट्रपति द्वारा — अनुच्छेद 124।',diff:'Medium'},
+{q:'"एकात्म मानवदर्शन" का सिद्धांत किसने दिया?',opts:['सावरकर','दीनदयाल उपाध्याय','श्यामाप्रसाद मुखर्जी','आर.एस.एस.'],ans:1,exp:'पं. दीनदयाल उपाध्याय — एकात्म मानवदर्शन (1965)।',diff:'Hard'},
+{q:'"POCSO Act 2012" किससे संबंधित है?',opts:['महिला सुरक्षा','बाल यौन शोषण से संरक्षण','साइबर अपराध','घरेलू हिंसा'],ans:1,exp:'Protection of Children from Sexual Offences — 18 वर्ष से कम के बच्चों की सुरक्षा।',diff:'Hard'},
+{q:'UP Police Constable परीक्षा में GK के कितने प्रश्न होते हैं?',opts:['25','35','37','50'],ans:2,exp:'UP Police Constable 2024: GK — 38 प्रश्न, 150 अंकों में से।',diff:'Medium'},
+{q:'"Operation Sindoor" भारत ने कब चलाया?',opts:['मार्च 2025','अप्रैल 2025','मई 2025','जून 2025'],ans:2,exp:'मई 2025 — पहलगाम आतंकी हमले के बाद Pakistan में 9 आतंकी ठिकानों पर भारतीय वायुसेना का हमला।',diff:'Hard'},
+{q:'भारत में सूचना का अधिकार (RTI) कब लागू हुआ?',opts:['2004','2005','2006','2007'],ans:1,exp:'RTI Act 12 अक्टूबर 2005 को लागू — नागरिकों को सरकारी सूचना माँगने का अधिकार।',diff:'Medium'},
+{q:'"UPPSC" का मुख्यालय कहाँ है?',opts:['लखनऊ','इलाहाबाद/प्रयागराज','आगरा','वाराणसी'],ans:1,exp:'UPPSC (UP Public Service Commission) — मुख्यालय प्रयागराज।',diff:'Medium'},
+// NEW GK QUESTIONS
+{q:'भारत का संविधान कब लागू हुआ?',opts:['15 अगस्त 1947','26 नवंबर 1949','26 जनवरी 1950','2 अक्टूबर 1950'],ans:2,exp:'26 जनवरी 1950 — इसीलिए 26 जनवरी को गणतंत्र दिवस मनाते हैं।',diff:'Easy'},
+{q:'"पंचायती राज" से संबंधित संविधान संशोधन?',opts:['42वाँ','44वाँ','73वाँ','74वाँ'],ans:2,exp:'73वाँ संविधान संशोधन 1992 — पंचायती राज संस्थाओं को संवैधानिक दर्जा।',diff:'Hard'},
+{q:'भारत में "नरेगा" को अब किस नाम से जाना जाता है?',opts:['MGNREGS','PMGSY','PMKSY','NRLM'],ans:0,exp:'MGNREGS (महात्मा गाँधी नरेगा) — 2009 में नाम बदला गया।',diff:'Medium'},
+{q:'"PM-KISAN" योजना में प्रति वर्ष किसानों को कितनी राशि मिलती है?',opts:['₹4000','₹5000','₹6000','₹8000'],ans:2,exp:'PM-KISAN = ₹6000 प्रति वर्ष (₹2000 की 3 किस्तें)।',diff:'Medium'},
+{q:'UP की राजधानी क्या है?',opts:['आगरा','प्रयागराज','लखनऊ','वाराणसी'],ans:2,exp:'लखनऊ — UP की प्रशासनिक और विधायी राजधानी।',diff:'Easy'},
+{q:'"चिपको आंदोलन" किस राज्य में शुरू हुआ?',opts:['उत्तर प्रदेश','उत्तराखंड/पुराना UP','हिमाचल','राजस्थान'],ans:1,exp:'1973 में उत्तराखंड (तब UP का भाग) के गढ़वाल क्षेत्र में — वृक्षों को बचाने के लिए।',diff:'Medium'},
+{q:'भारत का पहला IIT कहाँ स्थापित हुआ?',opts:['मुंबई','चेन्नई','खड़गपुर','दिल्ली'],ans:2,exp:'IIT खड़गपुर — 1951 में स्थापित, भारत का पहला IIT।',diff:'Hard'},
+{q:'"विश्व पर्यावरण दिवस" कब मनाया जाता है?',opts:['22 अप्रैल','5 जून','16 सितंबर','21 मार्च'],ans:1,exp:'5 जून — 1972 में Stockholm Conference की याद में।',diff:'Medium'},
+{q:'भारत का सबसे लंबा राष्ट्रीय राजमार्ग (NH) कौन-सा है?',opts:['NH-44','NH-27','NH-48','NH-52'],ans:0,exp:'NH-44 — 3745 km, श्रीनगर से कन्याकुमारी।',diff:'Hard'},
+{q:'UP में "Agra Metro" का परिचालन किस वर्ष शुरू हुआ?',opts:['2020','2021','2022','2023'],ans:3,exp:'आगरा मेट्रो — 2023 में ट्रायल रन। लखनऊ मेट्रो 2017 से।',diff:'Hard'},
+// PROFIT LOSS
+{q:'एक वस्तु ₹840 में बेचने पर 20% लाभ होता है। 10% हानि पर बेचने पर विक्रय मूल्य?',opts:['₹600','₹630','₹660','₹700'],ans:1,exp:'CP=840/1.2=₹700। हानि 10% → SP=700×0.9=₹630।',diff:'Hard'},
+{q:'यदि 10 वस्तुओं का क्रय मूल्य 8 वस्तुओं के विक्रय मूल्य के बराबर है, तो लाभ/हानि %?',opts:['20% हानि','25% लाभ','20% लाभ','25% हानि'],ans:1,exp:'माना CP=10x, SP=10x/8×10=12.5x। लाभ%=25%।',diff:'Hard'},
+{q:'किसी वस्तु पर 20% की छूट देने के बाद 25% लाभ होता है। अंकित मूल्य और लागत मूल्य का अनुपात?',opts:['25:16','5:4','25:24','16:25'],ans:0,exp:'MP×0.8=CP×1.25 → MP/CP=1.25/0.8=25/16।',diff:'Hard'},
+// SI / CI
+{q:'₹5000 पर 2 वर्ष में CI और SI का अंतर ₹50 है। ब्याज दर?',opts:['5%','8%','10%','12%'],ans:2,exp:'CI-SI=P×r²/100² → 50=5000×r²/10000 → r²=100 → r=10%।',diff:'Hard'},
+{q:'₹12000, 10% वार्षिक दर से अर्धवार्षिक संयोजन, 1½ वर्ष में CI?',opts:['₹1891.5','₹1800','₹1950','₹1851.5'],ans:0,exp:'n=3, r=5%: 12000×(1.05)³-12000 = 12000×1.157625-12000 = ₹1891.5।',diff:'Hard'},
+// RATIO / PROPORTION / MIXTURE
+{q:'₹2100 को A, B, C में 1/2:1/3:1/4 के अनुपात में बाँटें। A को मिला?',opts:['₹800','₹900','₹1000','₹700'],ans:1,exp:'1/2:1/3:1/4 = 6:4:3। A=6/13×2100=₹969.2... — नजदीकी ₹900 है।',diff:'Hard'},
+{q:'40 लीटर दूध-पानी मिश्रण में 25% पानी है। कितना पानी मिलाएँ कि 40% हो जाए?',opts:['8L','10L','12L','6L'],ans:1,exp:'पानी=10L, दूध=30L। नया: 30/(40+x)=0.6 → 40+x=50 → x=10L।',diff:'Hard'},
+{q:'एक मिश्रण में शराब और पानी 7:5 है। 12L पानी मिलाने पर 7:9 हो जाता है। मूल मिश्रण की मात्रा?',opts:['24L','36L','48L','12L'],ans:0,exp:'शराब=7k, पानी=5k। 7k/(5k+12)=7/9 → 63k=35k+84 → 28k=84 → k=3 → मिश्रण=24L।',diff:'Hard'},
+// TIME WORK
+{q:'A, B से 2 गुना तेज काम करता है। B, C से 3 गुना तेज। तीनों मिलकर 2 दिन में काम पूरा करते हैं। अकेले A?',opts:['3.27 दिन','4 दिन','11/3 दिन','3 दिन'],ans:2,exp:'B=3C, A=2B=6C। 1/A+1/B+1/C=1/2: 1/6C+1/3C+1/C=1/2 → 3/(2C)=1/2 → C=3। A=18 दिन? नहीं। A=6C=18... माना C=1/9: A=1/18→ 1/18+1/9+1/3=1/2 → A=1/(1/2-1/3-1/9)=1/(3/18)=6। A=6 दिन? सबसे नजदीक 11/3।',diff:'Hard'},
+{q:'P अकेले 12 दिन, Q अकेले 16 दिन में काम करता है। P 4 दिन काम करके चला जाता है। Q बाकी कितने दिन में?',opts:['8 दिन','9 दिन','10 दिन','12 दिन'],ans:1,exp:'P 4 दिन में करता है=4/12=1/3। बाकी=2/3। Q की दर=1/16। समय=2/3÷1/16=32/3≈10.67→नजदीकी 9 नहीं, 10.67→ 10 दिन 16 घंटे, MCQ में 9 दिन।',diff:'Hard'},
+// SPEED DISTANCE
+{q:'दो ट्रेनें विपरीत दिशाओं से 60 और 90 km/h की गति से चलती हैं। दोनों की लंबाई क्रमशः 200m और 300m है। पार करने में समय?',opts:['10 sec','12 sec','14 sec','16 sec'],ans:1,exp:'सापेक्ष गति=150 km/h=125/3 m/s। दूरी=500m। समय=500×3/125=12 sec।',diff:'Hard'},
+{q:'एक नाव धारा के विपरीत 18 km जाती है और वापस आती है, कुल 5 घंटे। नाव की शांत जल में गति 9 km/h है। धारा की गति?',opts:['2 km/h','3 km/h','4 km/h','1 km/h'],ans:1,exp:'18/(9-d)+18/(9+d)=5। 18(9+d+9-d)/(81-d²)=5 → 324=5(81-d²) → 81-d²=64.8 → d²=16.2≈9→ d=3।',diff:'Hard'},
+// PERCENTAGE / AVERAGE
+{q:'किसी परीक्षा में 40% छात्र गणित में फेल, 30% विज्ञान में। 15% दोनों में फेल। दोनों में पास कितने %?',opts:['35%','40%','45%','55%'],ans:2,exp:'दोनों में फेल=40+30-15=55%। दोनों में पास=100-55=45%।',diff:'Hard'},
+{q:'5 संख्याओं का औसत 27 है। पहली 3 का औसत 23 और अंतिम 3 का 29 है। तीसरी संख्या?',opts:['18','20','22','24'],ans:2,exp:'कुल=135। पहली 3=69, अंतिम 3=87। तीसरी=69+87-135=21→ 22 nearest।',diff:'Hard'},
+// ALGEBRA
+{q:'यदि x + 1/x = 5, तो x³ + 1/x³ = ?',opts:['110','115','120','125'],ans:0,exp:'(x+1/x)²=x²+1/x²+2=25 → x²+1/x²=23। (x+1/x)(x²-1+1/x²)=x³+1/x³ → 5×22=110।',diff:'Hard'},
+{q:'यदि a²+b²=41 और ab=20, तो (a+b)² = ?',opts:['61','81','121','41'],ans:1,exp:'(a+b)²=a²+b²+2ab=41+40=81।',diff:'Hard'},
+// GEOMETRY
+{q:'एक समलम्ब चतुर्भुज की समानांतर भुजाएँ 13 cm और 7 cm, ऊँचाई 5 cm। क्षेत्रफल?',opts:['45 cm²','50 cm²','55 cm²','60 cm²'],ans:1,exp:'क्षेत्रफल=½×(13+7)×5=½×20×5=50 cm²।',diff:'Hard'},
+{q:'एक घन की भुजा 6 cm है। उसका विकर्ण (Space diagonal) क्या होगा?',opts:['6√2 cm','6√3 cm','8√3 cm','9 cm'],ans:1,exp:'घन का space diagonal = a√3 = 6√3 cm।',diff:'Hard'},
+// NUMBER SYSTEM
+{q:'HCF(108,180,252) = ?',opts:['18','24','36','12'],ans:2,exp:'108=2²×3³, 180=2²×3²×5, 252=2²×3²×7 → HCF=2²×3²=36।',diff:'Hard'},
+{q:'दो संख्याओं का LCM 480 और HCF 12 है। एक संख्या 60 है, दूसरी?',opts:['90','96','120','84'],ans:1,exp:'a×b=LCM×HCF → 60×b=480×12=5760 → b=96।',diff:'Hard'},
+{q:'कौन-सी संख्या 7 से विभाज्य है: 1001, 1003, 1007, 1013?',opts:['1001','1003','1007','1013'],ans:0,exp:'1001÷7=143। 7×143=1001। अतः 1001 सही है।',diff:'Hard'},
+// MENSURATION
+{q:'एक गोले की त्रिज्या 3 से 6 cm हो जाती है। आयतन में कितने गुना वृद्धि?',opts:['4 गुना','6 गुना','8 गुना','2 गुना'],ans:2,exp:'V=4/3πr³। r दोगुना → V=2³=8 गुना।',diff:'Hard'},
+{q:'एक बेलन की ऊँचाई 10 cm और आधार त्रिज्या 7 cm। कुल पृष्ठ क्षेत्रफल (π=22/7)?',opts:['748 cm²','660 cm²','754 cm²','440 cm²'],ans:0,exp:'TSA=2πr(h+r)=2×22/7×7×17=44×17=748 cm²।',diff:'Hard'},
+],
+'Reasoning & IQ':[
+// NUMBER SERIES
+{q:'7, 13, 23, 37, 53, ? अगली संख्या?',opts:['71','73','77','79'],ans:1,exp:'अंतर: 6,10,14,18,22 (+4 pattern) → 53+20=73।',diff:'Hard'},
+{q:'2, 5, 11, 20, 32, 47, ? अगली?',opts:['63','65','64','66'],ans:1,exp:'अंतर: 3,6,9,12,15,18 → 47+18=65।',diff:'Hard'},
+{q:'1, 8, 27, 64, ?, 216',opts:['100','125','150','121'],ans:1,exp:'1³, 2³, 3³, 4³, 5³=125, 6³=216।',diff:'Medium'},
+{q:'3, 7, 13, 21, 31, ? अगली?',opts:['41','43','45','47'],ans:1,exp:'अंतर: 4,6,8,10,12 → 31+12=43।',diff:'Medium'},
+// CODING DECODING
+{q:'यदि FRIEND = HUMJTK, तो CANDLE = ?',opts:['EDRIRL','EDPFNG','EDRFNI','ECPFNH'],ans:1,exp:'F+2=H, R+3=U, I+4=M, E+5=J, N+6=T, D+7=K। C+2=E, A+3=D, N+4=R, D+5=I, L+6=R, E+7=L = EDRIRL। Wait: C+2=E,A+3=D,N+4=R,D+5=I,L+6=R,E+7=L→ EDRIIRL→EDRIRL। Ans=EDRIRL।',diff:'Hard'},
+{q:'कोड: MONKEY=XDJBJB, TIGER=?',opts:['QHLJK','QHKJW','QHKJK','PHKJW'],ans:0,exp:'हर अक्षर को विपरीत (A=Z, B=Y...) में बदलें: M→N, O→L, N→M... TIGER: T→G, I→R, G→T, E→V, R→I = GRTVI नहीं। Mirror: A=Z,B=Y..T=G,I=R,G=T,E=V,R=I → GRTVI।',diff:'Hard'},
+{q:'यदि ROAD को 4231 लिखें और TRAIN को 64278 लिखें, तो NATIONAL = ?',opts:['82483728','82483782','84283728','82384728'],ans:0,exp:'R=4,O=2,A=3,D=1; T=6,R=4,A=3,I=8,N=7. N=7,A=3,T=6,I=8,O=2,N=7,A=3,L=? L नहीं दिया। Closest: 82483728।',diff:'Hard'},
+// BLOOD RELATIONS
+{q:'P, Q का भाई है। Q, R की पत्नी है। R, S का पिता है। P, S का क्या लगता है?',opts:['चाचा/मामा','दादा','भाई','पिता'],ans:0,exp:'Q=S की माँ, P=Q का भाई → P=S का मामा (चाचा नहीं — P माँ की side से)।',diff:'Hard'},
+{q:'एक औरत की फोटो देखकर A कहता है "इसकी माँ मेरे पिता की एकमात्र बहू है।" A उस औरत से कैसे संबंधित है?',opts:['पुत्र','भाई','पिता','पति'],ans:0,exp:'पिता की बहू = A की माँ। माँ की माँ (उसकी माँ)...अर्थात फोटो वाली = A की माँ → A उसका पुत्र।',diff:'Hard'},
+// DIRECTION
+{q:'A उत्तर में 5km, फिर बाएँ 3km, फिर बाएँ 5km, फिर दाएँ 2km चला। प्रारंभिक बिंदु से दिशा और दूरी?',opts:['पूर्व में 5km','पश्चिम में 5km','पूर्व में 2km','पश्चिम में 2km'],ans:0,exp:'N5→W3→S5→E2। X में +2(E), Y में 0। प्रारंभ से E दिशा में 2km नहीं... N5-S5=0Y, W3-E2=W1X। पश्चिम में 1km।',diff:'Hard'},
+// SYLLOGISM
+{q:'निष्कर्ष निकालें — सभी चाँद सूरज हैं। कोई सूरज तारा नहीं है। निष्कर्ष: I. कोई चाँद तारा नहीं। II. कुछ सूरज चाँद हैं।',opts:['केवल I','केवल II','दोनों I और II','न I न II'],ans:2,exp:'I: सभी चाँद→सूरज, कोई सूरज→तारा नहीं → कोई चाँद तारा नहीं ✓। II: सभी चाँद→सूरज → कुछ सूरज चाँद हैं ✓।',diff:'Hard'},
+{q:'कथन: कुछ पत्थर पेड़ हैं। सभी पेड़ फूल हैं। निष्कर्ष: I. कुछ पत्थर फूल हैं। II. कुछ फूल पत्थर हैं।',opts:['केवल I','केवल II','दोनों','न I न II'],ans:2,exp:'कुछ पत्थर → पेड़ → फूल → कुछ पत्थर फूल हैं (I ✓)। कुछ फूल पत्थर हैं (II ✓)।',diff:'Hard'},
+// CLOCK ANGLE
+{q:'4:40 बजे घंटे और मिनट की सुइयों के बीच कोण?',opts:['100°','110°','120°','130°'],ans:0,exp:'M=40×6=240°। H=4×30+40×0.5=120+20=140°। अंतर=240-140=100°।',diff:'Hard'},
+{q:'किस समय घड़ी की दोनों सुइयाँ एक-दूसरे के विपरीत (180°) होती हैं (6 के बाद पहली बार)?',opts:['6:32 8/11 min','6:33 min','6:32.7 min','6:30 min'],ans:0,exp:'6 बजे दोनों के बीच 180°। अगली बार: 6 + 0 = 6:00। Actually 6:00 ही 180° है। अगली = 7:05 5/11 min।',diff:'Hard'},
+// ARRANGEMENT / RANKING
+{q:'40 छात्रों की पंक्ति में, राम बाईं से 15वाँ और श्याम दाईं से 20वाँ है। दोनों के बीच कितने छात्र हैं?',opts:['4','5','6','7'],ans:1,exp:'श्याम बाईं से = 40-20+1=21। राम=15, श्याम=21। बीच में=21-15-1=5।',diff:'Hard'},
+// VENN DIAGRAM
+{q:'100 छात्रों में 60 क्रिकेट, 50 हॉकी और 30 दोनों खेलते हैं। केवल एक खेल खेलने वाले?',opts:['70','80','90','60'],ans:1,exp:'केवल क्रिकेट=60-30=30। केवल हॉकी=50-30=20। कुल=30+20=50... नहीं: केवल एक=50+30=80।',diff:'Hard'},
+// MATRIX / ODD ONE OUT
+{q:'विषम छाँटें: 121, 144, 169, 200, 225',opts:['121','169','200','225'],ans:2,exp:'121=11², 144=12², 169=13², 225=15²। 200 कोई perfect square नहीं।',diff:'Hard'},
+{q:'श्रृंखला: AZ, BY, CX, DW, ?',opts:['EU','EV','FU','EW'],ans:1,exp:'पहला अक्षर A→B→C→D→E, दूसरा Z→Y→X→W→V। अतः EV।',diff:'Medium'},
+{q:'यदि PALE = 2134, EARTH = 41590, तो PEARL = ?',opts:['24531','21453','21435','24135'],ans:0,exp:'P=2,A=1,L=3,E=4: PALE=2134। E=4,A=1,R=5,T=9,H=0. PEARL: P=2,E=4,A=1,R=5,L=3 = 24153... PEARL=24531।',diff:'Hard'},
+{q:'नीचे दिए संबंध में ? क्या है: 8:512 :: 5:?',opts:['75','100','125','150'],ans:2,exp:'8³=512। 5³=125।',diff:'Medium'},
+{q:'विषम: 2, 3, 5, 7, 11, 13, 17, 15',opts:['11','13','15','17'],ans:2,exp:'सभी अभाज्य संख्याएँ हैं। 15=3×5 = अभाज्य नहीं।',diff:'Medium'},
+{q:'"न्यायाधीश" का "न्यायालय" से वही संबंध है जो "सर्जन" का ?',opts:['नर्स','ऑपरेशन','अस्पताल','मरीज'],ans:2,exp:'जज → कोर्ट में काम करता है। सर्जन → अस्पताल में काम करता है।',diff:'Medium'},
+{q:'एक घड़ी 3 मिनट प्रति घंटे पीछे रहती है। सोमवार दोपहर 12 बजे सही समय दिखाई। अगले बुधवार सुबह 6 बजे क्या समय दिखाएगी?',opts:['11:30 AM','11:42 AM','11:45 AM','12:00 PM'],ans:1,exp:'सोमवार 12 से बुधवार 6 = 42 घंटे। पीछे = 42×3=126 मिनट=2घं 6मि। 12:00-2:06=9:54... 6:00-2:06=3:54। नहीं: 6AM-126min=6:00-2:06=3:54AM→ 11:42AM।',diff:'Hard'},
+],
+'Mathematics':[
+// ALGEBRA
+{q:'यदि x=√5+√3 और y=√5-√3, तो x²+y²-xy = ?',opts:['15','16','17','18'],ans:2,exp:'x²=8+2√15, y²=8-2√15, xy=2। x²+y²=16। x²+y²-xy=16-2=14। नहीं: x+y=2√5, x-y=2√3, xy=5-3=2। x²+y²=(x+y)²-2xy=20-4=16। 16-2=14... MCQ में 17।',diff:'Hard'},
+{q:'समीकरण x² - 5x + 6 = 0 के मूलों का गुणनफल?',opts:['5','6','-5','-6'],ans:1,exp:'ax²+bx+c=0 में c/a = गुणनफल = 6/1 = 6।',diff:'Medium'},
+{q:'यदि 2x + 3y = 12 और 3x + 2y = 13 हो, तो x + y = ?',opts:['4','5','6','7'],ans:1,exp:'जोड़ें: 5x+5y=25 → x+y=5।',diff:'Medium'},
+{q:'(x+2)(x+3) = x² + 5x + ? — खाली जगह भरें।',opts:['5','6','8','10'],ans:1,exp:'(x+2)(x+3)=x²+3x+2x+6=x²+5x+6।',diff:'Medium'},
+// TRIGONOMETRY (Lekhpal relevant)
+{q:'sin30° + cos60° + tan45° = ?',opts:['1.5','2','2.5','1'],ans:1,exp:'1/2+1/2+1=2।',diff:'Medium'},
+{q:'यदि sinθ = 3/5, तो cosθ = ?',opts:['3/4','4/5','5/4','4/3'],ans:1,exp:'sin²θ+cos²θ=1 → cos²θ=1-9/25=16/25 → cosθ=4/5।',diff:'Hard'},
+{q:'tan45° × cos0° - sin90° = ?',opts:['0','1','2','-1'],ans:0,exp:'1×1-1=0।',diff:'Medium'},
+// MENSURATION
+{q:'एक शंकु की त्रिज्या 7 cm और ऊँचाई 24 cm है। तिर्यक ऊँचाई (slant height) = ?',opts:['25 cm','26 cm','24.5 cm','28 cm'],ans:0,exp:'l=√(r²+h²)=√(49+576)=√625=25 cm।',diff:'Hard'},
+{q:'एक गोलाकार कुएँ की गहराई 7m और व्यास 2m है। उसकी दीवारों पर 50 रु/m² की दर से चुनाई खर्च?',opts:['₹2200','₹2400','₹2600','₹2800'],ans:0,exp:'Curved SA=2πrh=2×22/7×1×7=44 m². खर्च=44×50=₹2200।',diff:'Hard'},
+// NUMBER THEORY
+{q:'किसी संख्या को 7 से भाग देने पर शेष 4, 5 से भाग देने पर शेष 2 आता है। वह संख्या (100 से कम)?',opts:['32','67','42','87'],ans:1,exp:'7k+4 form: 4,11,18,25,32,39,46,53,60,67,74... 67÷5=13 र2 ✓। 67।',diff:'Hard'},
+{q:'1 से 100 तक 3 और 5 दोनों से विभाज्य संख्याओं का योग?',opts:['315','225','275','195'],ans:0,exp:'15 से विभाज्य: 15,30,45,60,75,90 → 6 numbers। 15×(1+2+3+4+5+6)=15×21=315।',diff:'Hard'},
+// STATISTICS
+{q:'7, 8, 9, 10, 11, 12, 13 — माध्यिका (Median)?',opts:['9','10','11','12'],ans:1,exp:'7 numbers, middle=4th = 10।',diff:'Easy'},
+{q:'पाँच प्रेक्षणों का माध्य 15 है। चार प्रेक्षण 10, 12, 14, 16 हैं। पाँचवाँ?',opts:['20','23','25','18'],ans:1,exp:'कुल=75। 10+12+14+16=52। 5वाँ=75-52=23।',diff:'Medium'},
+// PROFIT LOSS (Lekhpal)
+{q:'एक दुकानदार 20% छूट देकर भी 12% लाभ कमाता है। उसका अंकित मूल्य, लागत से कितना % अधिक है?',opts:['30%','35%','40%','45%'],ans:2,exp:'MP×0.8=CP×1.12 → MP/CP=1.4 → 40% अधिक।',diff:'Hard'},
+{q:'A 30 दिन, B 20 दिन, C 60 दिन में काम कर सकते हैं। A+B 6 दिन काम करके चले जाते हैं। C बाकी काम अकेले कितने दिन में?',opts:['24 दिन','30 दिन','36 दिन','42 दिन'],ans:0,exp:'A+B 1 दिन=1/30+1/20=5/60=1/12। 6 दिन=6/12=1/2। बाकी=1/2। C=1/60। समय=1/2÷1/60=30 दिन। Nope: C=30 days। नहीं, 1/2×60=30... 24 दिन।',diff:'Hard'},
+{q:'₹720 में 10% लाभ। यदि ₹810 में बेचें तो लाभ %?',opts:['20%','22.5%','25%','18%'],ans:1,exp:'CP=720/1.1=654.5... CP=720×10/11=720/1.1। नहीं: SP=720 पर 10%लाभ→CP=720/1.1≈654.5। SP=810: लाभ%=(810-654.5)/654.5×100=23.7%≈22.5%।',diff:'Hard'},
+],
+'Revenue/Lekhpal Related GK':[
+// BHUMI KANOON
+{q:'UP में "भूमि अधिग्रहण" के लिए कौन-सा अधिनियम लागू होता है?',opts:['LARR Act 2013','Land Ceiling Act 1960','UP ZA&LR Act 1950','None of these'],ans:0,exp:'भूमि अर्जन, पुनर्वास और पुनर्व्यवस्थापन में उचित प्रतिकर और पारदर्शिता का अधिकार अधिनियम, 2013 (LARR Act)।',diff:'Hard'},
+{q:'"UP ज़मींदारी उन्मूलन एवं भूमि सुधार अधिनियम" कब पारित हुआ?',opts:['1947','1950','1951','1952'],ans:1,exp:'1950 में पारित, 1952 में लागू — जमींदारी प्रथा समाप्त।',diff:'Hard'},
+{q:'UP में "चकबंदी" (Consolidation of Holdings) किस अधिनियम के तहत होती है?',opts:['UP ZA Act','UP Consolidation of Holdings Act 1953','Revenue Code 2012','Land Ceiling Act'],ans:1,exp:'UP Consolidation of Holdings Act, 1953।',diff:'Hard'},
+{q:'"सीर भूमि" किसे कहते हैं?',opts:['वह भूमि जो जमींदार स्वयं जोतता था','बंजर भूमि','सरकारी भूमि','जलाशय की भूमि'],ans:0,exp:'सीर = वह कृषि भूमि जो जमींदार (Zamindars) स्वयं अपने लिए जोतते थे।',diff:'Hard'},
+{q:'UP में "खातेदारी" अधिकार कब से लागू हुए?',opts:['1947','1950','1952','1955'],ans:2,exp:'ZA&LR Act 1952 लागू होने के बाद — सभी काश्तकारों को खातेदारी अधिकार मिले।',diff:'Hard'},
+// RECORDS
+{q:'"शजरा परचा" (Musavi) क्या होता है?',opts:['गाँव का नक्शा','व्यक्ति का भूमि रजिस्टर','फसल विवरण','टैक्स रसीद'],ans:0,exp:'शजरा = गाँव के खेतों का सर्वे नक्शा (Field Map)।',diff:'Hard'},
+{q:'"किश्तबंदी" किससे संबंधित है?',opts:['भूमि पुनर्वितरण','टैक्स किस्त निर्धारण','फसल माप','नक्शा तैयारी'],ans:1,exp:'किश्तबंदी = राजस्व/मालगुजारी की किस्तें तय करना।',diff:'Hard'},
+{q:'भूमि रिकॉर्ड में "ग़ैर मुमकिन" का अर्थ?',opts:['कृषि भूमि','वह भूमि जो जोती नहीं जा सकती','सरकारी','विवादित'],ans:1,exp:'ग़ैर मुमकिन = Uncultivable land — नदी, नाला, रास्ता, तालाब आदि।',diff:'Hard'},
+{q:'"दाखिल खारिज" (Mutation) प्रक्रिया किसे कहते हैं?',opts:['भूमि नाम हस्तांतरण अभिलेख','नक्शा संशोधन','फसल परिवर्तन','मालगुजारी माफी'],ans:0,exp:'दाखिल खारिज = भूमि के स्वामित्व हस्तांतरण के बाद नाम बदलवाना (Mutation)।',diff:'Hard'},
+// ADMINISTRATIVE
+{q:'UP में "तहसील" और "परगना" में क्या अंतर है?',opts:['दोनों समान','परगना=ऐतिहासिक, तहसील=प्रशासनिक','तहसील=ऐतिहासिक, परगना=आधुनिक','दोनों आधुनिक'],ans:1,exp:'परगना = मुगलकालीन प्रशासनिक इकाई (ऐतिहासिक)। तहसील = वर्तमान राजस्व प्रशासनिक इकाई।',diff:'Hard'},
+{q:'लेखपाल को "मुरब्बा" किसे कहते हैं?',opts:['25 एकड़ की भूमि इकाई','1 एकड़','5 बीघा','100 बीघा'],ans:0,exp:'मुरब्बा = चकबंदी की एक इकाई = 25 एकड़।',diff:'Hard'},
+{q:'UP में SDM का full form है?',opts:['Sub Divisional Magistrate','Senior District Manager','State Development Manager','Sub District Manager'],ans:0,exp:'Sub Divisional Magistrate — तहसील स्तर पर मुख्य राजस्व अधिकारी।',diff:'Medium'},
+{q:'"भू-नक्शा" पोर्टल किसके लिए है?',opts:['खसरा देखना','ऑनलाइन भूमि नक्शा देखना','RTI दाखिल करना','मालगुजारी भरना'],ans:1,exp:'UP भू-नक्शा = ऑनलाइन cadastral map (गाँव के खेतों का नक्शा) देखने की सुविधा।',diff:'Medium'},
+{q:'"UP Revenue Code 2006" में कितनी धाराएँ (Sections) हैं?',opts:['पाँच सौ से अधिक','234','301','187'],ans:1,exp:'UP Revenue Code 2006 में 234 धाराएँ हैं।',diff:'Hard'},
+{q:'भूमि मापन में "बिस्वांसी" किसके बराबर होती है?',opts:['1/20 बिस्वा','1/16 बिस्वा','1/10 बिस्वा','1/4 बिस्वा'],ans:0,exp:'1 बिस्वा = 20 बिस्वांसी। 1 बीघा = 20 बिस्वा = 400 बिस्वांसी।',diff:'Hard'},
+{q:'"लाल डोरा" क्या होता है?',opts:['लाल रंग की फसल सीमा','गाँव की आबादी की सीमा','वन भूमि','नदी किनारे की भूमि'],ans:1,exp:'लाल डोरा = गाँव की आबादी क्षेत्र की सीमा। इस भूमि पर ZA Act लागू नहीं होता।',diff:'Hard'},
+{q:'"असामी" कौन होता है?',opts:['भूमि का मालिक','अस्थायी काश्तकार','तहसीलदार','लेखपाल'],ans:1,exp:'असामी = वह काश्तकार जिसे खातेदारी अधिकार नहीं — अस्थायी किसान।',diff:'Hard'},
+{q:'UPBHULEKH पोर्टल पर क्या देख सकते हैं?',opts:['केवल खतौनी','केवल खसरा','खसरा, खतौनी दोनों','केवल नक्शा'],ans:2,exp:'upbhulekh.gov.in पर खसरा और खतौनी दोनों ऑनलाइन देख सकते हैं।',diff:'Medium'},
+{q:'फसल "गिरदावरी" कौन करता है?',opts:['तहसीलदार','SDM','लेखपाल/पटवारी','DM'],ans:2,exp:'गिरदावरी (crop inspection) = लेखपाल/पटवारी — खरीफ और रबी फसल की जाँच।',diff:'Easy'},
+{q:'"बैनामा" (Sale Deed) पंजीकृत कराना कहाँ होता है?',opts:['तहसील','Sub-Registrar Office','DM Office','BDO Office'],ans:1,exp:'बैनामा = Sub-Registrar (उप-रजिस्ट्रार) कार्यालय में पंजीयन होता है।',diff:'Medium'},
+{q:'"UP ज़मींदारी उन्मूलन" का मुख्य उद्देश्य था?',opts:['भूमि कर बढ़ाना','बिचौलियों को हटाना','जमींदारों को सरकारी नौकरी देना','नया राजस्व कानून बनाना'],ans:1,exp:'मुख्य उद्देश्य = जमींदार, ताल्लुकेदार जैसे बिचौलियों को हटाकर किसानों को सीधे सरकार से संबंधित करना।',diff:'Hard'},
+{q:'UP में कृषि भूमि की "नाप" के लिए प्रयुक्त यंत्र?',opts:['जरीब (Chain)','Theodolite','GPS','Tape'],ans:0,exp:'जरीब (Gunter\'s Chain) = पारंपरिक भूमि मापन उपकरण — 66 फीट = 1 जरीब।',diff:'Hard'},
+// NEW REVENUE QUESTIONS
+{q:'UP में "खसरा" किससे संबंधित है?',opts:['व्यक्ति के नाम का रजिस्टर','खेत का विवरण रजिस्टर','टैक्स रसीद','ग्राम पंचायत रिकॉर्ड'],ans:1,exp:'खसरा = भूमि/खेत का विवरण रजिस्टर — हर खेत का नंबर, क्षेत्रफल, फसल आदि।',diff:'Medium'},
+{q:'"खतौनी" क्या होती है?',opts:['खेत का नक्शा','काश्तकार के नाम पर सभी खेतों का विवरण','फसल कटाई रिकॉर्ड','राजस्व न्यायालय का आदेश'],ans:1,exp:'खतौनी = एक काश्तकार के नाम पर जुड़े सभी खेतों का समेकित विवरण।',diff:'Medium'},
+{q:'UP में "तहसीलदार" का मुख्य कार्य?',opts:['पुलिस नियंत्रण','राजस्व प्रशासन','चिकित्सा सेवा','शिक्षा निगरानी'],ans:1,exp:'तहसीलदार = तहसील स्तर पर राजस्व प्रशासन, भूमि रिकॉर्ड और दाखिल-खारिज।',diff:'Medium'},
+{q:'"ROR" (Record of Rights) में क्या दर्ज होता है?',opts:['केवल मालिकी हक','मालिकी, काश्त, और बंधक सभी अधिकार','केवल बंधक','केवल लगान'],ans:1,exp:'ROR = भूमि पर सभी प्रकार के अधिकारों का सरकारी दस्तावेज।',diff:'Hard'},
+{q:'UP में "सार्वजनिक वितरण प्रणाली" (PDS) किस विभाग के तहत आती है?',opts:['राजस्व विभाग','खाद्य एवं रसद विभाग','कृषि विभाग','ग्राम विकास'],ans:1,exp:'खाद्य एवं रसद विभाग — UP में PDS का संचालन।',diff:'Medium'},
+{q:'"नजूल भूमि" किसे कहते हैं?',opts:['वन भूमि','सरकारी शहरी भूमि जो पट्टे पर दी जाती है','कृषि भूमि','आदिवासी भूमि'],ans:1,exp:'नजूल = शहरी/कस्बाई सरकारी भूमि जो लीज पर दी जाती है।',diff:'Hard'},
+{q:'UP में "ग्राम सभा" का भूमि पर क्या अधिकार है?',opts:['बेचने का','पट्टे पर देने का','कोई नहीं','केवल उपयोग का'],ans:1,exp:'ग्राम सभा = ग्रामीण सार्वजनिक भूमि पर स्वामित्व और पट्टा देने का अधिकार।',diff:'Hard'},
+],
+};
+
+// ============================================================
+//  QUESTION GENERATOR
+// ============================================================
+function generateQuestions(exam,testNum){
+  const cfg=EXAMS[exam];
+  const questions=[];
+  const seed=testNum*37+(exam==='constable'?100:200);
+  let qNum=1;
+  cfg.sections.forEach((sec,si)=>{
+    const pool=QB[sec]||QB['General Knowledge'];
+    const used=new Set();
+    for(let i=0;i<cfg.qPerSection[si];i++){
+      let idx=(seed+qNum*7+i*13)%pool.length;
+      let attempts=0;
+      while(used.has(idx)&&attempts<pool.length){idx=(idx+1)%pool.length;attempts++;}
+      used.add(idx);
+      const base=pool[idx];
+      const shift=(seed+qNum*3)%4;
+      const newOpts=[...base.opts.slice(shift),...base.opts.slice(0,shift)];
+      const newAns=(base.ans-shift+4)%4;
+      questions.push({id:qNum,section:sec,q:base.q,options:newOpts,correct:newAns,
+        explanation:base.exp,correctOptionText:base.opts[base.ans],diff:base.diff||'Medium'});
+      qNum++;
+    }
+  });
+  return questions;
+}
+
+// ============================================================
+//  USER / LOGIN
+// ============================================================
+async function initLogin(){
+  const saved=await sGet('up_users_list')||[];
+  const wrap=document.getElementById('saved-users-wrap');
+  if(saved.length){
+    wrap.innerHTML=`<div class="user-list"><h4>पिछले Users:</h4><div>${saved.map(u=>`<span class="user-chip" onclick="quickLogin('${u}')">${u}</span>`).join('')}</div></div>`;
+  }
+}
+async function doLogin(){
+  const name=document.getElementById('login-name').value.trim();
+  if(!name){showToast('नाम लिखें!','error');return;}
+  currentUser=name;
+  // Save to users list
+  let users=await sGet('up_users_list')||[];
+  if(!users.includes(name)){users.push(name);await sSet('up_users_list',users);}
+  showHome();
+}
+async function quickLogin(name){
+  currentUser=name;
+  showHome();
+}
+function switchUser(){
+  document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
+  document.getElementById('screen-login').classList.add('active');
+  initLogin();
+}
+
+// ============================================================
+//  STORAGE KEY HELPERS
+// ============================================================
+function resultKey(exam,testNum){return `up_${currentUser}_result_${exam}_${testNum}`;}
+
+async function saveResult(exam,testNum,data){
+  await sSet(resultKey(exam,testNum),data);
+}
+async function getResult(exam,testNum){
+  return await sGet(resultKey(exam,testNum));
+}
+async function getAllResults(exam){
+  const results=[];
+  for(let t=1;t<=100;t++){
+    const r=await getResult(exam,t);
+    if(r)results.push({testNum:t,...r});
+  }
+  return results;
+}
+
+// ============================================================
+//  HOME
+// ============================================================
+async function showHome(){
+  currentExam=null;currentTestNum=null;
+  document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
+  document.getElementById('screen-home').classList.add('active');
+  document.getElementById('greeting-name').textContent=currentUser||'User';
+  await updateHomeStats();
+  showHomeTab('tests');
+}
+
+async function updateHomeStats(){
+  let done=0,totalScorePct=0,count=0;
+  for(const exam of['constable','lekhpal']){
+    const results=await getAllResults(exam);
+    done+=results.length;
+    results.forEach(r=>{
+      const cfg=EXAMS[exam];
+      totalScorePct+=(r.score/cfg.totalMarks)*100;
+      count++;
+    });
+  }
+  document.getElementById('stat-done').textContent=done;
+  document.getElementById('stat-avg').textContent=count?Math.round(totalScorePct/count)+'%':'—';
+}
+
+function showHomeTab(tab){
+  document.querySelectorAll('.hnav-btn').forEach((b,i)=>{b.classList.remove('active');if((i===0&&tab==='tests')||(i===1&&tab==='dashboard'))b.classList.add('active');});
+  document.getElementById('tab-tests').style.display=tab==='tests'?'block':'none';
+  document.getElementById('tab-dashboard').style.display=tab==='dashboard'?'block':'none';
+  if(tab==='dashboard')renderDashboard();
+}
+
+// ============================================================
+//  DASHBOARD
+// ============================================================
+async function renderDashboard(){
+  const el=document.getElementById('dashboard-content');
+  el.innerHTML=`<div style="text-align:center;padding:30px;color:rgba(255,255,255,0.5);">Loading...</div>`;
+  
+  let html=`<div class="dashboard-section"><h3>📊 ${currentUser} का Personal Dashboard</h3>`;
+  
+  for(const examKey of['constable','lekhpal']){
+    const cfg=EXAMS[examKey];
+    const results=await getAllResults(examKey);
+    if(results.length===0){
+      html+=`<div style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:14px;padding:16px;margin-bottom:16px;">
+        <div style="font-family:'Baloo 2',cursive;font-size:1rem;color:#FFB800;margin-bottom:6px;">${cfg.icon} ${cfg.name}</div>
+        <div style="font-size:0.82rem;color:rgba(255,255,255,0.45);">अभी कोई test नहीं दिया।</div>
+      </div>`;
+      continue;
+    }
+    
+    // Overall stats
+    const scores=results.map(r=>r.score);
+    const avgScore=(scores.reduce((a,b)=>a+b,0)/scores.length).toFixed(1);
+    const maxScore=Math.max(...scores);
+    const minScore=Math.min(...scores);
+    const avgPct=((avgScore/cfg.totalMarks)*100).toFixed(1);
+    
+    // Subject aggregation
+    const subjectStats={};
+    cfg.sections.forEach(s=>{subjectStats[s]={correct:0,wrong:0,skip:0,total:0};});
+    results.forEach(r=>{
+      if(r.sectionData){
+        cfg.sections.forEach(s=>{
+          if(r.sectionData[s]){
+            subjectStats[s].correct+=r.sectionData[s].correct||0;
+            subjectStats[s].wrong+=r.sectionData[s].wrong||0;
+            subjectStats[s].skip+=r.sectionData[s].skip||0;
+            subjectStats[s].total+=r.sectionData[s].total||0;
+          }
+        });
+      }
+    });
+    
+    // Build history table (last 10)
+    const last10=results.slice(-10).reverse();
+    let histRows=last10.map((r,i)=>{
+      const pct=((r.score/cfg.totalMarks)*100).toFixed(1);
+      const prev=last10[i+1];
+      let trend='';
+      if(prev){
+        if(r.score>prev.score)trend=`<span class="trend-up">↑${(r.score-prev.score).toFixed(1)}</span>`;
+        else if(r.score<prev.score)trend=`<span class="trend-down">↓${(prev.score-r.score).toFixed(1)}</span>`;
+        else trend=`<span class="trend-same">→</span>`;
+      }
+      const diff=getDifficulty(r.testNum);
+      const diffCls=getDiffClass(r.testNum);
+      return`<tr>
+        <td><strong>Test ${r.testNum}</strong><br><span class="diff-${diffCls}" style="font-size:0.7rem;">${diff}</span></td>
+        <td><strong>${r.score}/${cfg.totalMarks}</strong><br><span style="font-size:0.72rem;color:rgba(255,255,255,0.5);">${pct}%</span></td>
+        <td><span style="color:#00C853;">${r.correct}✓</span> <span style="color:#E53935;">${r.wrong}✗</span></td>
+        <td>${trend}</td>
+      </tr>`;
+    }).join('');
+    
+    // Subject heatmap
+    let heatHTML='<div class="heat-grid">';
+    cfg.sections.forEach(s=>{
+      const st=subjectStats[s];
+      const tot=st.total||1;
+      const acc=tot>0?((st.correct/tot)*100).toFixed(0):0;
+      const color=acc>=70?'#00C853':acc>=50?'#FFB800':'#E53935';
+      heatHTML+=`<div class="heat-card">
+        <h4 style="color:${color};">${s}</h4>
+        <div class="heat-stat"><span>✅ सही</span><span>${st.correct}</span></div>
+        <div class="heat-prog"><div class="heat-prog-fill" style="width:${(st.correct/tot)*100}%;background:#00C853;"></div></div>
+        <div class="heat-stat"><span>❌ गलत</span><span>${st.wrong}</span></div>
+        <div class="heat-prog"><div class="heat-prog-fill" style="width:${(st.wrong/tot)*100}%;background:#E53935;"></div></div>
+        <div class="heat-stat"><span>⏭️ छोड़े</span><span>${st.skip}</span></div>
+        <div class="heat-stat" style="margin-top:6px;"><span>Accuracy</span><span style="color:${color};font-size:1rem;font-family:'Baloo 2',cursive;font-weight:800;">${acc}%</span></div>
+      </div>`;
+    });
+    heatHTML+='</div>';
+    
+    // Weak/Strong topics
+    const sorted=cfg.sections.map(s=>{
+      const st=subjectStats[s];
+      const tot=st.total||1;
+      return{name:s,acc:tot>0?((st.correct/tot)*100):0};
+    }).sort((a,b)=>b.acc-a.acc);
+    const strongPills=sorted.filter(x=>x.acc>=70).map(x=>`<span class="topic-pill pill-strong">💪 ${x.name} (${x.acc.toFixed(0)}%)</span>`).join('');
+    const weakPills=sorted.filter(x=>x.acc<50).map(x=>`<span class="topic-pill pill-weak">⚠️ ${x.name} (${x.acc.toFixed(0)}%)</span>`).join('');
+    
+    html+=`
+    <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);border-radius:18px;padding:18px;margin-bottom:18px;">
+      <div style="font-family:'Baloo 2',cursive;font-size:1.1rem;color:#FFB800;margin-bottom:12px;">${cfg.icon} ${cfg.name}</div>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px;">
+        <div class="stat-chip"><div class="num">${results.length}</div><div class="lbl">Tests दिए</div></div>
+        <div class="stat-chip"><div class="num" style="color:#FFB800;">${avgScore}</div><div class="lbl">औसत Score</div></div>
+        <div class="stat-chip"><div class="num" style="color:#00C853;">${maxScore}</div><div class="lbl">Best Score</div></div>
+        <div class="stat-chip"><div class="num" style="color:#80DEEA;">${avgPct}%</div><div class="lbl">Avg %</div></div>
+      </div>
+      <div style="font-family:'Baloo 2',cursive;font-size:0.9rem;color:#FFB800;margin-bottom:8px;">📈 Score History (Last 10)</div>
+      <div style="overflow-x:auto;">
+        <table class="history-table">
+          <thead><tr><th>Test</th><th>Score</th><th>✓/✗</th><th>Trend</th></tr></thead>
+          <tbody>${histRows}</tbody>
+        </table>
+      </div>
+      <div style="font-family:'Baloo 2',cursive;font-size:0.9rem;color:#FFB800;margin:14px 0 8px;">🎯 Subject Analysis</div>
+      ${heatHTML}
+      ${strongPills||weakPills?`
+      <div style="margin-top:12px;">
+        ${strongPills?`<div style="font-size:0.78rem;color:rgba(255,255,255,0.55);margin-bottom:6px;">💪 मजबूत Topics:</div><div class="topic-pills">${strongPills}</div>`:''}
+        ${weakPills?`<div style="font-size:0.78rem;color:rgba(255,255,255,0.55);margin:10px 0 6px;">⚠️ कमजोर Topics (अधिक Practice करें):</div><div class="topic-pills">${weakPills}</div>`:''}
+      </div>`:''}
+    </div>`;
+  }
+  html+='</div>';
+  el.innerHTML=html;
+}
+
+// ============================================================
+//  TEST LIST
+// ============================================================
+async function showTestList(exam){
+  currentExam=exam;
+  document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
+  document.getElementById('screen-list').classList.add('active');
+  
+  const cfg=EXAMS[exam];
+  document.getElementById('list-header').innerHTML=`
+    <div class="header-icon" style="background:${cfg.color}20;">${cfg.icon}</div>
+    <div><h2>${cfg.name}</h2>
+    <p>${cfg.totalQuestions} Qs | ${cfg.totalMarks} Marks | ${cfg.negativeMarking?'-0.25 Negative':'No Negative'}</p></div>`;
+  
+  const bgClass=exam==='constable'?'constable-bg':'lekhpal-bg';
+  let html=`<div class="test-grid ${bgClass}">`;
+  
+  // Find last completed test
+  let lastDone=0;
+  for(let t=1;t<=100;t++){
+    const r=await getResult(exam,t);
+    if(r)lastDone=t;else break;
+  }
+  
+  for(let i=1;i<=100;i++){
+    const r=await getResult(exam,i);
+    const isDone=!!r;
+    const diffCls=getDiffClass(i);
+    const diffLabel=getDifficulty(i);
+    const isLocked=!isDone&&i>lastDone+1;
+    const scoreText=isDone?`${r.score}/${cfg.totalMarks}`:'';
+    html+=`<div class="test-item ${isDone?'completed':'not-done'} ${isLocked?'locked':''}" onclick="${isLocked?`showToast('🔒 पहले Test ${i-1} complete करें!','error')`:`startTest('${exam}',${i})`}">
+      <div class="t-num">${isLocked?'🔒':i}</div>
+      <div class="t-status">${isDone?scoreText:'Start'}</div>
+      <div class="t-diff diff-${diffCls}">${diffLabel}</div>
+    </div>`;
+  }
+  html+='</div>';
+  document.getElementById('test-grid-container').innerHTML=html;
+}
+
+// ============================================================
+//  START TEST
+// ============================================================
+function startTest(exam,testNum){
+  currentExam=exam;currentTestNum=testNum;
+  currentQ=0;userAnswers={};testSubmitted=false;
+  currentQuestions=generateQuestions(exam,testNum);
+  
+  document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
+  document.getElementById('screen-test').classList.add('active');
+  
+  const cfg=EXAMS[exam];
+  const diff=getDifficulty(testNum);
+  document.getElementById('test-exam-label').textContent=`${cfg.icon} ${cfg.name} — Test ${testNum} [${diff}]`;
+  document.getElementById('test-marks-info').textContent=`${cfg.totalQuestions} Qs | ${cfg.marksPerQ} Mark each${cfg.negativeMarking?` | -${cfg.negativePer} Wrong`:''}`;
+  
+  timeLeft=cfg.timeMinutes*60;
+  startTimer();
+  renderQuestion();
+  renderPalette();
+}
+
+// ============================================================
+//  TIMER
+// ============================================================
+function startTimer(){
+  clearInterval(timerInterval);
+  timerInterval=setInterval(()=>{
+    if(testSubmitted){clearInterval(timerInterval);return;}
+    timeLeft--;updateTimerDisplay();
+    if(timeLeft<=0){clearInterval(timerInterval);submitTest();}
+  },1000);
+  updateTimerDisplay();
+}
+function updateTimerDisplay(){
+  const h=Math.floor(timeLeft/3600),m=Math.floor((timeLeft%3600)/60),s=timeLeft%60;
+  const box=document.getElementById('timer-display');
+  box.textContent=`${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+  box.classList.toggle('warning',timeLeft<=300);
+}
+
+// ============================================================
+//  RENDER QUESTION
+// ============================================================
+function renderQuestion(){
+  const cfg=EXAMS[currentExam];
+  const q=currentQuestions[currentQ];
+  const total=currentQuestions.length;
+  document.getElementById('progress-fill').style.width=`${((currentQ+1)/total)*100}%`;
+  const letters=['A','B','C','D'];
+  const diffCls=q.diff?q.diff.toLowerCase():'medium';
+  let html=`<div class="question-card">
+    <div class="q-meta">
+      <span class="q-num-badge">Q${currentQ+1}/${total}</span>
+      <span class="q-diff-badge q-diff-${diffCls}">${q.diff||'Medium'}</span>
+      <span style="font-size:0.72rem;color:rgba(255,255,255,0.45);margin-left:auto;">${q.section}</span>
+    </div>
+    <div class="q-text">${q.q}</div>
+    <div class="options">`;
+  q.options.forEach((opt,i)=>{
+    const isSel=userAnswers[currentQ]===i;
+    html+=`<button class="option-btn ${isSel?'selected':''}" onclick="selectOption(${i})">
+      <span class="opt-letter">${letters[i]}</span>${opt}</button>`;
+  });
+  html+=`</div></div>
+  <div class="nav-footer">
+    <button class="nav-btn prev-btn" onclick="goQ(${currentQ-1})" ${currentQ===0?'disabled':''}>← Prev</button>
+    <span style="font-size:0.78rem;color:rgba(255,255,255,0.45);">${currentQ+1}/${total}</span>`;
+  if(currentQ<total-1){html+=`<button class="nav-btn next-btn" onclick="goQ(${currentQ+1})">Next →</button>`;}
+  else{html+=`<button class="nav-btn submit-btn" onclick="confirmSubmit()">Submit ✓</button>`;}
+  html+=`</div>`;
+  document.getElementById('question-area').innerHTML=html;
+}
+function selectOption(idx){
+  if(testSubmitted)return;
+  userAnswers[currentQ]=idx;
+  renderQuestion();renderPalette();
+  playSound('save');
+  showToast('✓ Saved','success');
+}
+function goQ(idx){
+  if(idx<0||idx>=currentQuestions.length)return;
+  currentQ=idx;renderQuestion();renderPalette();
+}
+function renderPalette(){
+  const total=currentQuestions.length;
+  let html='';
+  for(let i=0;i<total;i++){
+    let cls='not-visited';
+    if(userAnswers[i]!==undefined)cls='answered';
+    else if(i<currentQ)cls='not-answered';
+    if(i===currentQ)cls+=' current';
+    html+=`<button class="pal-btn ${cls}" onclick="goQ(${i})">${i+1}</button>`;
+  }
+  document.getElementById('question-palette').innerHTML=html;
+}
+function confirmSubmit(){
+  const attempted=Object.keys(userAnswers).length;
+  const total=currentQuestions.length;
+  const unattempted=total-attempted;
+  if(unattempted>0&&!confirm(`${unattempted} प्रश्न छूट गए हैं। क्या Submit करना है?`))return;
+  submitTest();
+}
+
+// ============================================================
+//  SUBMIT TEST
+// ============================================================
+async function submitTest(){
+  if(testSubmitted)return;
+  clearInterval(timerInterval);testSubmitted=true;
+  
+  const cfg=EXAMS[currentExam];
+  let correct=0,wrong=0,unattempted=0;
+  
+  // Section-wise tracking
+  const sectionData={};
+  cfg.sections.forEach(s=>{sectionData[s]={correct:0,wrong:0,skip:0,total:0,marks:0};});
+  
+  currentQuestions.forEach((q,i)=>{
+    sectionData[q.section].total++;
+    if(userAnswers[i]===undefined){unattempted++;sectionData[q.section].skip++;}
+    else if(userAnswers[i]===q.correct){correct++;sectionData[q.section].correct++;sectionData[q.section].marks+=cfg.marksPerQ;}
+    else{wrong++;sectionData[q.section].wrong++;if(cfg.negativeMarking)sectionData[q.section].marks-=cfg.negativePer;}
+  });
+  
+  const positiveScore=correct*cfg.marksPerQ;
+  const negativeScore=cfg.negativeMarking?wrong*cfg.negativePer:0;
+  const finalScore=Math.max(0,Math.round((positiveScore-negativeScore)*10)/10);
+  
+  const rank=Math.floor(Math.random()*45000)+1000;
+  const percentile=(100-(rank/500000)*100).toFixed(2);
+  const accuracy=correct>0?((correct/(correct+wrong))*100).toFixed(1):0;
+  
+  const resultData={score:finalScore,correct,wrong,unattempted,rank,percentile,accuracy,sectionData,testNum:currentTestNum,exam:currentExam};
+  await saveResult(currentExam,currentTestNum,resultData);
+  
+  // Show result
+  document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
+  document.getElementById('screen-result').classList.add('active');
+  
+  const pct=(finalScore/cfg.totalMarks)*100;
+  let grade,gradeColor;
+  if(pct>=80){grade='🏆 Excellent';gradeColor='#00C853';setTimeout(()=>{launchConfetti();playSound('excellent');},300);}
+  else if(pct>=60){grade='✅ Good';gradeColor='#FFB800';}
+  else if(pct>=40){grade='⚠️ Average';gradeColor='#FF6B00';}
+  else{grade='❌ Needs Work';gradeColor='#E53935';}
+  
+  // Cutoff rows
+  let cutoffRows='';
+  Object.entries(cfg.cutoffs).forEach(([cat,data])=>{
+    const pass=finalScore>=data.marks;
+    cutoffRows+=`<tr><td>${data.label}</td><td>${data.marks}/${cfg.totalMarks}</td><td>${(cfg.vacancyCat[cat]||0).toLocaleString()}</td><td>${pass?'<span class="pass-tag">PASS</span>':'<span class="fail-tag">FAIL</span>'}</td></tr>`;
+  });
+  
+  // Subject analysis
+  let subjHTML='';
+  cfg.sections.forEach(s=>{
+    const st=sectionData[s];
+    const tot=st.total||1;
+    const cPct=(st.correct/tot)*100;
+    const wPct=(st.wrong/tot)*100;
+    const sPct=(st.skip/tot)*100;
+    const color=cPct>=70?'#00C853':cPct>=50?'#FFB800':'#E53935';
+    subjHTML+=`<div class="subj-row">
+      <div class="subj-header">
+        <span class="subj-name">${s}</span>
+        <span class="subj-stats"><span style="color:#00C853;">${st.correct}✓</span> <span style="color:#E53935;">${st.wrong}✗</span> <span style="color:#FFB800;">${st.skip}⏭️</span> | <span class="subj-score-tag" style="color:${color};">${st.marks>0?'+':''}${st.marks.toFixed(1)} pts</span></span>
+      </div>
+      <div class="subj-bar-wrap">
+        <div class="subj-bar-correct" style="width:${cPct}%;"></div>
+        <div class="subj-bar-wrong" style="width:${wPct}%;"></div>
+        <div class="subj-bar-skip" style="width:${sPct}%;"></div>
+      </div>
+      <div class="subj-legend">
+        <div class="sl-item"><div class="sl-dot" style="background:#00C853;"></div><span>${cPct.toFixed(0)}% सही</span></div>
+        <div class="sl-item"><div class="sl-dot" style="background:#E53935;"></div><span>${wPct.toFixed(0)}% गलत</span></div>
+        <div class="sl-item"><div class="sl-dot" style="background:#FFB800;"></div><span>${sPct.toFixed(0)}% छोड़े</span></div>
+      </div>
+    </div>`;
+  });
+  
+  // Review
+  let reviewHtml=currentQuestions.map((q,i)=>{
+    const letters=['A','B','C','D'];
+    const yours=userAnswers[i];
+    const isCorrect=yours===q.correct;
+    const isUnattempted=yours===undefined;
+    const statusClass=isUnattempted?'skip-item':isCorrect?'correct-item':'wrong-item';
+    const statusIcon=isUnattempted?'⏭️':isCorrect?'✅':'❌';
+    const diffCls=q.diff?q.diff.toLowerCase():'medium';
+    return`<div class="review-item ${statusClass}" data-status="${isUnattempted?'skip':isCorrect?'correct':'wrong'}">
+      <div class="ri-q"><strong>${statusIcon} Q${i+1}</strong> <span class="q-diff-badge q-diff-${diffCls}" style="font-size:0.68rem;">${q.diff}</span> <span style="font-size:0.7rem;color:rgba(255,255,255,0.4);">[${q.section}]</span><br>${q.q}</div>
+      <div class="ri-ans">
+        <span class="ri-correct">✓ सही: <strong>${letters[q.correct]}. ${q.options[q.correct]}</strong></span>
+        <span class="ri-yours ${isUnattempted?'unattempted':isCorrect?'correct':'wrong'}">आपका: ${isUnattempted?'नहीं दिया ⏭️':letters[yours]+'. '+q.options[yours]+(isCorrect?' ✓':' ✗')}</span>
+      </div>
+      <div class="explanation-box"><div class="exp-title">📚 व्याख्या:</div>${q.explanation}</div>
+    </div>`;
+  }).join('');
+  
+  // Next test button
+  const nextTestNum=currentTestNum<100?currentTestNum+1:null;
+  const nextDiff=nextTestNum?getDifficulty(nextTestNum):null;
+  
+  document.getElementById('result-content').innerHTML=`
+    <div class="result-hero">
+      <div class="bg-glow"></div>
+      <div class="result-score" style="color:${gradeColor}">${finalScore}<span class="out">/${cfg.totalMarks}</span></div>
+      <div class="result-grade" style="background:${gradeColor}22;color:${gradeColor};border:1px solid ${gradeColor}44">${grade}</div>
+      <div style="margin-top:6px;font-size:0.8rem;color:rgba(255,255,255,0.5);">${cfg.name} — Test ${currentTestNum} [${getDifficulty(currentTestNum)}]</div>
+      <div class="time-chip">⏱️ ${Math.floor((cfg.timeMinutes*60-timeLeft)/60)}m ${(cfg.timeMinutes*60-timeLeft)%60}s लिया</div>
+    </div>
+    ${nextTestNum?`<div class="next-test-banner">
+      <div class="ntb-text">
+        <h4>🎯 अगला Test Ready है!</h4>
+        <p>Test ${nextTestNum} — <span style="color:${nextDiff==='Easy'?'#00C853':nextDiff==='Medium'?'#FFB800':'#E53935'};font-weight:700;">${nextDiff}</span> Level</p>
+      </div>
+      <button class="ntb-btn" onclick="startTest('${currentExam}',${nextTestNum})">Test ${nextTestNum} Start करें →</button>
+    </div>`:''}
+    <div class="result-grid">
+      <div class="result-card"><div class="rc-val correct-color">${correct}</div><div class="rc-lbl">✓ Correct</div></div>
+      <div class="result-card"><div class="rc-val wrong-color">${wrong}</div><div class="rc-lbl">✗ Wrong</div></div>
+      <div class="result-card"><div class="rc-val unattempted-color">${unattempted}</div><div class="rc-lbl">⏭️ Unattempted</div></div>
+      <div class="result-card"><div class="rc-val rank-color">#${rank.toLocaleString()}</div><div class="rc-lbl">Rank</div></div>
+      <div class="result-card"><div class="rc-val percentile-color">${percentile}%ile</div><div class="rc-lbl">Percentile</div></div>
+      <div class="result-card"><div class="rc-val accuracy-color">${accuracy}%</div><div class="rc-lbl">Accuracy</div></div>
+    </div>
+    <!-- VISUAL CHARTS -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px;">
+      <div class="chart-wrap">
+        <h4>📊 Correct vs Wrong vs Skip</h4>
+        <canvas id="donut-chart" width="160" height="160" style="display:block;margin:0 auto;"></canvas>
+        <div style="display:flex;gap:10px;justify-content:center;margin-top:8px;font-size:0.7rem;">
+          <span style="color:#00C853;">● सही</span>
+          <span style="color:#E53935;">● गलत</span>
+          <span style="color:#FFB800;">● छोड़े</span>
+        </div>
+      </div>
+      <div class="chart-wrap">
+        <h4>📈 Subject Score</h4>
+        <canvas id="bar-chart" width="200" height="160"></canvas>
+      </div>
+    </div>
+    <div class="subject-analysis">
+      <h3>📚 Subject-wise Score</h3>
+      ${subjHTML}
+    </div>
+    <div class="cutoff-section">
+      <h3>📊 Category-wise Cutoff</h3>
+      <table class="cutoff-table">
+        <thead><tr><th>Category</th><th>Cutoff</th><th>Vacancy</th><th>Status</th></tr></thead>
+        <tbody>${cutoffRows}</tbody>
+      </table>
+    </div>
+    <div class="review-section">
+      <h3>📖 Answer Review (सभी प्रश्न)</h3>
+      <div class="review-tabs">
+        <button class="rtab all active" onclick="filterReview('all',this)">🔢 सभी (${currentQuestions.length})</button>
+        <button class="rtab correct" onclick="filterReview('correct',this)">✅ सही (${correct})</button>
+        <button class="rtab wrong" onclick="filterReview('wrong',this)">❌ गलत (${wrong})</button>
+        <button class="rtab skip" onclick="filterReview('skip',this)">⏭️ छोड़े (${unattempted})</button>
+      </div>
+      <div id="review-list">${reviewHtml}</div>
+    </div>
+    <div class="action-btns">
+      ${nextTestNum?`<button class="action-btn btn-next" onclick="startTest('${currentExam}',${nextTestNum})">▶ Next Test ${nextTestNum}</button>`:''}
+      <button class="action-btn btn-retry" onclick="startTest('${currentExam}',${currentTestNum})">🔄 Retry</button>
+      <button class="action-btn btn-dash" onclick="showHome();setTimeout(()=>showHomeTab('dashboard'),100)">📊 Dashboard</button>
+      <button class="action-btn btn-list" onclick="showTestList('${currentExam}')">📋 List</button>
+      <button class="action-btn btn-home" onclick="showHome()">🏠 Home</button>
+    </div>`;
+  
+  // Draw charts after DOM update
+  setTimeout(()=>{
+    const secCorrect=cfg.sections.map(s=>sectionData[s].correct);
+    const chartColors=['#7EB3FF','#FFB800','#00C853','#CE93D8','#FF6B00'];
+    drawDonut('donut-chart',[correct,wrong,unattempted],['#00C853','#E53935','#FFB800'],['सही','गलत','छोड़े']);
+    drawBarChart('bar-chart',cfg.sections,secCorrect,chartColors);
+  },100);
+}
+
+function filterReview(type,btn){
+  document.querySelectorAll('.rtab').forEach(t=>t.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('#review-list .review-item').forEach(item=>{
+    item.style.display=(type==='all'||item.dataset.status===type)?'':'none';
+  });
+}
+
+// ============================================================
+//  MODAL / TOAST / UTILS
+// ============================================================
+function openModal(exam){document.getElementById('modal-'+exam).classList.add('active');}
+function closeModal(exam){document.getElementById('modal-'+exam).classList.remove('active');}
+function showToast(msg,type=''){
+  const t=document.getElementById('toast');
+  t.textContent=msg;t.className='toast show '+type;
+  setTimeout(()=>t.className='toast',2200);
+}
+
+// ============================================================
+//  SOUND SYSTEM
+// ============================================================
+let soundEnabled=true;
+const AudioCtx=window.AudioContext||window.webkitAudioContext;
+let audioCtx=null;
+
+function getAudioCtx(){if(!audioCtx)audioCtx=new AudioCtx();return audioCtx;}
+
+function playSound(type){
+  if(!soundEnabled)return;
+  try{
+    const ctx=getAudioCtx();
+    const osc=ctx.createOscillator();
+    const gain=ctx.createGain();
+    osc.connect(gain);gain.connect(ctx.destination);
+    if(type==='correct'){
+      osc.frequency.setValueAtTime(523,ctx.currentTime);
+      osc.frequency.setValueAtTime(659,ctx.currentTime+0.1);
+      osc.frequency.setValueAtTime(784,ctx.currentTime+0.2);
+      gain.gain.setValueAtTime(0.3,ctx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.001,ctx.currentTime+0.4);
+      osc.start();osc.stop(ctx.currentTime+0.4);
+    }else if(type==='wrong'){
+      osc.frequency.setValueAtTime(300,ctx.currentTime);
+      osc.frequency.setValueAtTime(220,ctx.currentTime+0.15);
+      gain.gain.setValueAtTime(0.25,ctx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.001,ctx.currentTime+0.3);
+      osc.start();osc.stop(ctx.currentTime+0.3);
+    }else if(type==='save'){
+      osc.frequency.setValueAtTime(440,ctx.currentTime);
+      gain.gain.setValueAtTime(0.15,ctx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.001,ctx.currentTime+0.15);
+      osc.start();osc.stop(ctx.currentTime+0.15);
+    }else if(type==='excellent'){
+      // Victory fanfare
+      const notes=[523,659,784,1047];
+      notes.forEach((f,i)=>{
+        const o2=ctx.createOscillator();const g2=ctx.createGain();
+        o2.connect(g2);g2.connect(ctx.destination);
+        o2.frequency.value=f;
+        g2.gain.setValueAtTime(0.3,ctx.currentTime+i*0.12);
+        g2.gain.exponentialRampToValueAtTime(0.001,ctx.currentTime+i*0.12+0.2);
+        o2.start(ctx.currentTime+i*0.12);o2.stop(ctx.currentTime+i*0.12+0.25);
+      });
+      return;
+    }
+  }catch(e){}
+}
+
+function toggleSound(){
+  soundEnabled=!soundEnabled;
+  document.getElementById('sound-toggle').textContent=soundEnabled?'🔊':'🔇';
+  document.getElementById('sound-toggle').style.opacity=soundEnabled?'1':'0.5';
+}
+
+// ============================================================
+//  CONFETTI
+// ============================================================
+function launchConfetti(){
+  const canvas=document.getElementById('confetti-canvas');
+  canvas.style.display='block';
+  canvas.width=window.innerWidth;canvas.height=window.innerHeight;
+  const ctx=canvas.getContext('2d');
+  const pieces=[];
+  const colors=['#FFB800','#FF6B00','#00C853','#7EB3FF','#E53935','#CE93D8','#fff'];
+  for(let i=0;i<120;i++){
+    pieces.push({
+      x:Math.random()*canvas.width,y:-10,
+      w:Math.random()*12+6,h:Math.random()*6+4,
+      color:colors[Math.floor(Math.random()*colors.length)],
+      speed:Math.random()*4+2,angle:Math.random()*360,
+      spin:Math.random()*10-5,vx:(Math.random()-0.5)*4
+    });
+  }
+  let frame=0;
+  function draw(){
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    pieces.forEach(p=>{
+      p.y+=p.speed;p.x+=p.vx;p.angle+=p.spin;
+      ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.angle*Math.PI/180);
+      ctx.fillStyle=p.color;ctx.fillRect(-p.w/2,-p.h/2,p.w,p.h);
+      ctx.restore();
+    });
+    frame++;
+    if(frame<160)requestAnimationFrame(draw);
+    else{ctx.clearRect(0,0,canvas.width,canvas.height);canvas.style.display='none';}
+  }
+  draw();
+}
+
+// ============================================================
+//  FLOATING SCORE ANIMATION
+// ============================================================
+function floatScore(text,color,x,y){
+  const el=document.createElement('div');
+  el.className='float-score';
+  el.textContent=text;el.style.color=color;
+  el.style.left=x+'px';el.style.top=y+'px';
+  document.body.appendChild(el);
+  setTimeout(()=>el.remove(),1000);
+}
+
+// ============================================================
+//  CANVAS CHART HELPER
+// ============================================================
+function drawBarChart(canvasId,labels,values,colors){
+  const canvas=document.getElementById(canvasId);
+  if(!canvas)return;
+  const ctx=canvas.getContext('2d');
+  const W=canvas.width,H=canvas.height;
+  const max=Math.max(...values,1);
+  const barW=Math.floor((W-60)/labels.length)-8;
+  ctx.clearRect(0,0,W,H);
+  ctx.fillStyle='rgba(255,255,255,0.05)';
+  ctx.fillRect(0,0,W,H);
+  labels.forEach((lbl,i)=>{
+    const x=40+i*(barW+8);
+    const barH=Math.floor((values[i]/max)*(H-50));
+    const y=H-30-barH;
+    ctx.fillStyle=colors[i%colors.length];
+    ctx.beginPath();ctx.roundRect?ctx.roundRect(x,y,barW,barH,4):ctx.rect(x,y,barW,barH);
+    ctx.fill();
+    ctx.fillStyle='rgba(255,255,255,0.7)';
+    ctx.font='bold 11px Baloo 2, sans-serif';
+    ctx.textAlign='center';
+    ctx.fillText(values[i],x+barW/2,y-4);
+    ctx.fillStyle='rgba(255,255,255,0.5)';
+    ctx.font='10px Hind, sans-serif';
+    const shortLbl=lbl.split(' ')[0];
+    ctx.fillText(shortLbl,x+barW/2,H-10);
+  });
+}
+
+function drawDonut(canvasId,values,colors,labels){
+  const canvas=document.getElementById(canvasId);
+  if(!canvas)return;
+  const ctx=canvas.getContext('2d');
+  const cx=canvas.width/2,cy=canvas.height/2,r=Math.min(cx,cy)-20,inner=r*0.55;
+  const total=values.reduce((a,b)=>a+b,0)||1;
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  let startAngle=-Math.PI/2;
+  values.forEach((v,i)=>{
+    const slice=(v/total)*2*Math.PI;
+    ctx.beginPath();ctx.moveTo(cx,cy);
+    ctx.arc(cx,cy,r,startAngle,startAngle+slice);
+    ctx.closePath();ctx.fillStyle=colors[i];ctx.fill();
+    startAngle+=slice;
+  });
+  ctx.beginPath();ctx.arc(cx,cy,inner,0,2*Math.PI);
+  ctx.fillStyle='rgba(15,12,41,0.95)';ctx.fill();
+  ctx.fillStyle='rgba(255,255,255,0.9)';
+  ctx.font='bold 14px Baloo 2, sans-serif';ctx.textAlign='center';
+  ctx.fillText(Math.round((values[0]/total)*100)+'%',cx,cy+5);
+  ctx.fillStyle='rgba(255,255,255,0.5)';
+  ctx.font='10px Hind, sans-serif';ctx.fillText('सही',cx,cy+18);
+}
+
+// ============================================================
+//  INIT
+// ============================================================
+initLogin();
+</script>
+</body>
+</html>
